@@ -1,94 +1,173 @@
 {
  "meta": {
-  "updated_at": "2026-12-01T13:26:27Z",
-  "headline": "한국 11월 수출 2배·반도체 265%↑에 코스피 5,284 4일째 상승, 비트코인 6.1만 달러 반등…미 10년물 5% 재돌파가 부담",
+  "updated_at": "2026-12-01T22:27:05Z",
+  "headline": "AI주 반등에 나스닥 1.3%↑·미 10년물 5% 재돌파, 호르무즈 기뢰 피격에 WTI 4.9% 급등…비트코인 6만 달러대 회복",
   "bullets": [
-   "한국 11월 수출이 전년 대비 2배 넘게 늘고 반도체 출하 265% 급증(CNBC), 코스피는 1.21% 오른 5,284.58로 4거래일 연속 상승·코스닥은 하락.",
-   "미 10년물 국채금리 장중 5% 재돌파(7.5bp↑) — 9일 FOMC 인상 앞두고 오늘 밤 미국장 성장주·코인 부담 요인.",
-   "비트코인 6.1만 달러대 반등에도 현물 ETF 9거래일 연속 유출·11월 62억 달러 순유출(출시 후 최대), 공포·탐욕 지수 12.",
-   "SK하이닉스 3일간 20%↑, 삼성전자 HBM 가격 150% 인상 보도…반면 오픈AI는 200억 달러 투자 유치 난항.",
-   "유로존 물가 3년 고점서 둔화에도 ECB 인상 여지, WTI 83.7달러·원달러 1,326.7원·금 3,689달러.",
-   "다음 변수: 2일 ISM 제조업·JOLTS, 3일 디지털자산법 공청회·세일즈포스, 4일 미 고용, 9일 FOMC, 10일 CPI."
+   "뉴욕증시 3대 지수 사흘째 상승 — 나스닥 1.31% 오른 24,800, 엔비디아 2.7%·브로드컴 5.4%↑(정부 지분 검토 보도).",
+   "미 10년물 5.05%로 5% 재돌파 — 10월 구인 773.9만 건(약 2년 반 만 최고)에 9일 FOMC 25bp 인상 완전 반영, 1월 추가 인상 확률 64%(CME).",
+   "호르무즈 해협서 유조선 3척 기뢰 피격에 WTI 86.41달러(+4.87%)·브렌트 94.79달러, 금은 달러 강세에 1% 하락.",
+   "비트코인 앤트로픽 '해독 위협 아냐' 해명·숏 청산에 4%대 반등해 6만 달러대 회복, 다만 공포·탐욕 지수 12·ETF 유출 지속.",
+   "국내: 코스피 4일 연속 상승(5,284.58) 뒤 미 반도체 강세는 우호적이나 유가·금리 급등은 부담, 원/달러 1,328원·증안펀드 위원장에 강면욱 선임.",
+   "다음 변수: 오늘 밤 ADP·세일즈포스, 3일 디지털자산법 공청회·젠슨 황 상원 청문회, 4일 미 고용, 9일 FOMC, 10일 CPI."
   ],
   "schedule": "매일 07:19 · 22:19 (KST)"
  },
  "articles": [
   {
-   "id": "20261201-kr-nov-exports-chips",
-   "title": "한국 11월 수출 2배 이상 급증…반도체 수출 265%↑",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
-   "published": "2026-12-01T08:27:00Z",
-   "added": "2026-12-01T13:26:27Z",
-   "summary": "한국의 11월 수출이 전년 대비 두 배 넘게 늘었고 반도체 출하가 265% 급증하며 증가를 이끌었다. 메모리 가격 상승과 AI 수요가 반도체 수출을 끌어올린 것으로 풀이된다.",
-   "why": "반도체 중심의 수출 호조가 확인되며 삼성전자·SK하이닉스 등 반도체주와 원화에 우호적인 재료가 될 수 있다. 다만 기저효과·가격 효과 비중은 함께 볼 필요.",
-   "markets": [
-    "국내주식",
-    "원자재·환율"
-   ],
-   "impact": "호재",
-   "importance": 3,
-   "tickers": [
-    "005930.KS",
-    "000660.KS"
-   ]
-  },
-  {
-   "id": "20261201-kospi-4day-rally",
-   "title": "코스피 1.21% 오른 5,284.58…외국인 매수에 4거래일 연속 상승",
-   "source": "산경투데이",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xOWpCcEk4aFo4NzM1bGhRU1EyRV94Z2p2cVVRTDY5YmI2LVJkY1V4UE1Oc0I5RlpnTGw3cDJaNnVCNXhsZ21lVE94Vkx2MDFjUGFrNnZtTlRSSTJGWmt3d1NvdUFIbFFVRk1lX0M5bzjSAXRBVV95cUxNbGFzQUJqaXZpdXBVVmhxbFJzUHhVLU1uUnlPM3ptaWJvRFI1aGFaOVAwdWkxS1I2RGoyX2NsR0dsSm9SUGswN1p5Vms5STdocGNQSy1wUGlGS0dzdW4zLVZyMFRXbUVCREx1U2NhVlBYdXBjeQ?oc=5",
-   "published": "2026-12-01T07:59:00Z",
-   "added": "2026-12-01T13:26:27Z",
-   "summary": "코스피가 1일 1.21% 오른 5,284.58에 마감하며 4거래일 연속 상승했다. 외국인 순매수와 반도체 강세가 지수를 끌어올렸고, 코스닥은 하락해 대형주 중심 장세가 이어졌다.",
-   "why": "증안펀드 가동 기대와 수출 호조가 겹치며 대형 반도체주 위주로 수급이 돌아오는 흐름. 코스닥 약세로 체감 온도는 종목별로 엇갈릴 수 있음.",
+   "id": "20261202-kr-stabilization-fund-chair",
+   "title": "증안펀드 투자관리위원장에 강면욱 전 국민연금 CIO 선임",
+   "source": "SBS Biz",
+   "url": "https://biz.sbs.co.kr/article/20000350194",
+   "published": "2026-12-01T21:53:00Z",
+   "added": "2026-12-01T22:27:05Z",
+   "summary": "증권시장안정펀드 투자관리위원장에 강면욱 전 국민연금 기금운용본부장이 선임된 것으로 전해졌다. 투자관리위원회는 출자기관의 투자 의사결정 기구로 출자·집행·회수 등 전반의 지침을 정한다. 앞서 증안펀드는 캐피털콜 진행을 결정한 바 있다.",
+   "why": "집행 컨트롤타워가 정해지면서 증안펀드 매수 집행이 구체화될 수 있어 국내 증시 하단 지지 기대 요인이다.",
    "markets": [
     "국내주식"
    ],
    "impact": "호재",
+   "importance": 2,
+   "tickers": []
+  },
+  {
+   "id": "20261202-us-close-ai-3day",
+   "title": "뉴욕증시 AI주 반등에 3대 지수 사흘째 상승…나스닥 1.31%↑",
+   "source": "이투데이",
+   "url": "https://www.etoday.co.kr/news/view/2655526",
+   "published": "2026-12-01T21:19:00Z",
+   "added": "2026-12-01T22:27:05Z",
+   "summary": "12월 첫 거래일 다우 0.22%, S&P500 0.81%, 나스닥 1.31%(24,800.05) 올라 3대 지수가 사흘 연속 상승했다. 엔비디아 2.70%, 브로드컴 5.41%, 메타 2.29%, 앤트로픽 4.05% 올랐고 마이크로소프트는 2.41% 내렸다. 10년물 금리가 5.06%로 11bp 뛰었지만 AI주 매수세가 우위였다.",
+   "why": "금리 5% 재돌파에도 반도체·AI주가 버틴 것은 11월 급락 뒤 저가 매수가 살아났다는 신호로 읽히나, 베어드는 금리·규제 변수로 변동성이 이어질 수 있다고 봤다.",
+   "markets": [
+    "미국주식"
+   ],
+   "impact": "호재",
    "importance": 3,
    "tickers": [
-    "KOSPI"
+    "NVDA",
+    "AVGO",
+    "META",
+    "MSFT",
+    "ANT"
    ]
   },
   {
-   "id": "20261201-skhynix-20pct-3days",
-   "title": "SK하이닉스 3거래일 만에 20%↑…미국 D램 팹 계획 득실 논란",
-   "source": "매일경제",
-   "url": "https://www.mk.co.kr/news/stock/12222416",
-   "published": "2026-12-01T09:40:00Z",
-   "added": "2026-12-01T13:26:27Z",
-   "summary": "SK하이닉스 주가가 3거래일 동안 약 20% 올랐다. 미국 내 D램 공장 건설 추진을 두고 시장에서는 호재인지 부담인지 평가가 갈리고 있다.",
-   "why": "미국 생산 거점은 관세·고객 대응에 유리할 수 있지만 대규모 투자 부담과 수익성 희석 우려도 함께 거론됨.",
+   "id": "20261202-btc-anthropic-relief",
+   "title": "앤트로픽 \"암호 해독 위협 아냐\" 해명에 비트코인 6만 달러대 회복",
+   "source": "블록미디어",
+   "url": "https://www.blockmedia.co.kr/archives/1172941",
+   "published": "2026-12-01T20:52:00Z",
+   "added": "2026-12-01T22:27:05Z",
+   "summary": "비트코인은 하루 4.43% 올라 60,537달러를 기록했고 장중 61,428달러까지 회복했다. 이더리움 4.03%, 솔라나 4.65% 상승했으며, 앤트로픽 연구가 비트코인이 쓰는 타원곡선 암호·SHA-256이 아닌 격자 암호에 관한 것이라는 설명이 불안을 누그러뜨렸다. 24시간 청산 약 3.26억 달러 중 72%가 숏 포지션이었다.",
+   "why": "숏 청산이 반등을 키웠지만 ETF 유출과 극단적 공포 심리가 이어져 추세 전환으로 보기엔 이르다는 해석이 가능하다.",
    "markets": [
-    "국내주식"
+    "코인"
+   ],
+   "impact": "호재",
+   "importance": 2,
+   "tickers": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "ZEC",
+    "HYPE"
+   ]
+  },
+  {
+   "id": "20261202-hormuz-mines-oil",
+   "title": "호르무즈서 유조선 3척 기뢰 피격…WTI 4.87% 급등, 금은 1% 하락",
+   "source": "뉴스핌",
+   "url": "https://www.newspim.com/news/view/20261202000020",
+   "published": "2026-12-01T20:00:00Z",
+   "added": "2026-12-01T22:27:05Z",
+   "summary": "이란 혁명수비대 해군은 호르무즈 해협을 빠져나가던 유조선 3척이 기뢰에 맞아 폭발·화재가 났다고 밝혔다. WTI는 4.87% 오른 86.41달러, 브렌트는 4.81% 오른 94.79달러로 마감했고, 후티의 사우디 에너지시설 공격도 늘었다. 금 선물은 달러 강세 속에 1% 내린 3,600.40달러였다.",
+   "why": "유가 급등은 인플레이션·금리 상승 압력을 키워 성장주와 코인에 부담이 될 수 있고, 원유 수입국인 한국에는 비용 상승 요인이다.",
+   "markets": [
+    "원자재·환율",
+    "거시·금리"
+   ],
+   "impact": "악재",
+   "importance": 3,
+   "tickers": [
+    "CL",
+    "BZ",
+    "GC"
+   ]
+  },
+  {
+   "id": "20261202-fidelity-hype-trust",
+   "title": "피델리티, 델라웨어에 하이퍼리퀴드 펀드 신탁 등록…HYPE ETF 가능성",
+   "source": "블록미디어",
+   "url": "https://www.blockmedia.co.kr/archives/1172909",
+   "published": "2026-12-01T19:20:00Z",
+   "added": "2026-12-01T22:27:05Z",
+   "summary": "피델리티가 11월 19일 델라웨어에 'Fidelity Hyperliquid Fund' 신탁을 등록했고 대변인이 이를 확인했다. 아직 SEC에 ETF 신청서를 내지는 않았으며 수수료·티커도 공개되지 않았다. 미국에는 이미 21셰어즈·비트와이즈·그레이스케일의 HYPE ETF 3종이 상장돼 있다.",
+   "why": "대형 운용사 진입 기대는 HYPE 수급에 긍정적일 수 있으나, 신탁 등록만으로 출시가 확정된 것은 아니다.",
+   "markets": [
+    "코인"
+   ],
+   "impact": "호재",
+   "importance": 1,
+   "tickers": [
+    "HYPE"
+   ]
+  },
+  {
+   "id": "20261202-cftc-247-roundtable",
+   "title": "CFTC, 15일 파생상품 24시간 거래 원탁회의…코인베이스·골드만·CME 참여",
+   "source": "Genfinity",
+   "url": "https://genfinity.io/2026/12/01/cftc-24-7-derivatives-roundtable-tokenization-collateral/",
+   "published": "2026-12-01T18:00:00Z",
+   "added": "2026-12-01T22:27:05Z",
+   "summary": "미 CFTC가 12월 15일 워싱턴에서 미국 파생상품 시장의 24시간·연중무휴 거래 전환을 논의하는 원탁회의 참가자 명단을 공개했다. 코인베이스·서클·로빈후드와 골드만삭스·CME·ICE 등이 참여하며, 토큰화·스테이블코인을 활용한 청산·담보 문제도 다룬다. 셀리그 의장은 일률적 접근은 하지 않겠다고 밝혔다.",
+   "why": "24시간 거래가 제도화되면 코인 시장과 전통 파생시장의 연결이 강해질 수 있어 코인베이스·서클 등 관련 기업에 중장기 관심 요인이다.",
+   "markets": [
+    "코인",
+    "미국주식"
+   ],
+   "impact": "중립",
+   "importance": 1,
+   "tickers": [
+    "COIN",
+    "CRCL",
+    "HOOD",
+    "CME"
+   ]
+  },
+  {
+   "id": "20261202-trump-nvda-stake",
+   "title": "트럼프, 정부의 엔비디아 지분 취득 검토 보도…주가 3%대 상승",
+   "source": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612020156459161",
+   "published": "2026-12-01T16:56:00Z",
+   "added": "2026-12-01T22:27:05Z",
+   "summary": "세마포가 백악관 관계자를 인용해 트럼프 대통령이 정부 차원의 엔비디아 지분 취득을 진지하게 검토하고 있다고 보도했다. 아직 엔비디아에 제안한 것은 없으며, 지난해 인텔 지분 9.9% 취득 사례가 거론됐다. 엔비디아는 장중 3% 넘게 올라 157.54달러를 기록했다.",
+   "why": "정부 지원 기대가 대중국 칩 우회 의혹·의회 질의 부담을 일부 상쇄했으나, 경영 정치화 우려도 함께 제기될 수 있다.",
+   "markets": [
+    "미국주식"
    ],
    "impact": "혼재",
    "importance": 2,
    "tickers": [
-    "000660.KS"
+    "NVDA",
+    "INTC"
    ]
   },
   {
-   "id": "20261201-samsung-hbm-price",
-   "title": "삼성전자, 내년 메모리 공급 부족 심화 전망…HBM 가격 150% 인상 보도",
-   "source": "매일경제",
-   "url": "https://www.mk.co.kr/news/stock/12222313",
-   "published": "2026-12-01T08:37:00Z",
-   "added": "2026-12-01T13:26:27Z",
-   "summary": "삼성전자가 내년 메모리 공급 부족이 더 심해질 것으로 보고 HBM 가격을 150% 인상한다는 내용이 보도됐다. AI 서버용 고대역폭메모리 수요가 공급을 웃도는 상황이 이어지고 있다는 판단이다.",
-   "why": "HBM 가격 상승은 메모리 업체 수익성 개선 기대를 키울 수 있으나, 최근 범용 D램·낸드 고정가는 약세라 제품별 온도차가 있음.",
+   "id": "20261202-jolts-ism",
+   "title": "미 10월 구인 773.9만 건…약 2년 반 만에 최고, ISM 제조업 55.4",
+   "source": "Investing.com(Reuters)",
+   "url": "https://www.investing.com/news/economy-news/us-job-openings-increase-to-highest-level-in-nearly-212-years-5059110",
+   "published": "2026-12-01T15:00:00Z",
+   "added": "2026-12-01T22:27:05Z",
+   "summary": "10월 JOLTS 구인건수는 21.4만 건 늘어난 773.9만 건으로 예상치 745만 건을 웃돌며 약 2년 반 만에 가장 많았다. 해고는 156.7만 건으로 줄었고 자발적 퇴직은 330만 건으로 감소했다. 11월 ISM 제조업 PMI는 55.4로 큰 변화가 없었고 고용지수는 54.2로 2022년 8월 이후 최고였다.",
+   "why": "노동시장이 견조하다는 지표라 연준의 추가 인상 근거가 될 수 있으며, CME 기준 12월 25bp 인상이 완전히 반영되고 1월 추가 인상 확률도 64%로 거론된다(뉴스핌).",
    "markets": [
-    "국내주식",
-    "미국주식"
+    "거시·금리"
    ],
-   "impact": "호재",
-   "importance": 2,
-   "tickers": [
-    "005930.KS",
-    "000660.KS",
-    "MU"
-   ]
+   "impact": "악재",
+   "importance": 3,
+   "tickers": []
   },
   {
    "id": "20261201-us10y-5pct",
@@ -129,6 +208,25 @@
    ]
   },
   {
+   "id": "20261201-openai-20b-round",
+   "title": "오픈AI, 밸류 낮춘 200억 달러 투자 유치 마무리에 난항",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
+   "published": "2026-12-01T12:11:00Z",
+   "added": "2026-12-01T13:26:27Z",
+   "summary": "오픈AI가 기업가치를 낮춘 뒤에도 200억 달러 규모 자금 조달을 마무리하는 데 어려움을 겪고 있다는 보도가 나왔다. AI 투자 과열에 대한 투자자 경계가 커진 흐름이 반영됐다.",
+   "why": "AI 인프라 투자 지속성에 대한 의문은 엔비디아·클라우드·전력 인프라 등 AI 관련주 심리에 부담이 될 수 있음.",
+   "markets": [
+    "미국주식"
+   ],
+   "impact": "악재",
+   "importance": 2,
+   "tickers": [
+    "NVDA",
+    "MSFT"
+   ]
+  },
+  {
    "id": "20261201-btc-bounce-61k",
    "title": "비트코인 11월 최악의 달 뒤 6.1만 달러 반등…ETF 9거래일 연속 유출",
    "source": "CoinDesk",
@@ -148,59 +246,21 @@
    ]
   },
   {
-   "id": "20261201-btc-etf-nov-outflow",
-   "title": "미 비트코인 현물 ETF, 11월 62억 달러 순유출…출시 후 최대",
-   "source": "이투데이",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5eDlQQ2ZnUzZJbjhDVmg3bmE1d3VVdDV6bkZNSXRhTnA1b3F5R1JGS3lLeVpFTm1XZWpYeEdiWEp4UUVkd2hYbmJ4QW12R3JLUFFfcQ?oc=5",
-   "published": "2026-12-01T08:17:00Z",
+   "id": "20261201-binance-freeze-6-5b",
+   "title": "바이낸스, 해킹 연루 주소 2만3,500곳에 65억 달러 동결 명령 전달 보도",
+   "source": "블루밍비트",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5GenBlSVA1ekdPcnFQOHZEYWVGM1RQMHlOX0VhV1haek1EZmt4NFhQbGJNcGpOOHQ3QzNXLXhVZ29ZR3p5X2xxT3lLNTFKWXNm?oc=5",
+   "published": "2026-12-01T11:34:00Z",
    "added": "2026-12-01T13:26:27Z",
-   "summary": "미국 비트코인 현물 ETF에서 11월 한 달간 62억 달러가 순유출돼 출시 이후 최대 월간 유출을 기록했다. 자금 이탈이 비트코인 반등을 제약하는 요인으로 꼽힌다.",
-   "why": "기관 수요 회복 여부가 바닥 판단의 핵심 지표. 유입 전환이 확인되기 전까지는 반등이 제한될 수 있음.",
+   "summary": "바이낸스가 해킹과 연루된 것으로 보이는 주소 약 2만3,500곳에 대해 총 65억 달러 규모 동결 명령을 전달했다는 보도가 나왔다. 구체적인 사건 경위는 추가 확인이 필요하다.",
+   "why": "대규모 동결은 시장 유동성·투자심리에 단기 변수. 관련 해킹 규모와 피해 거래소가 확인되면 영향이 커질 수 있음.",
    "markets": [
     "코인"
    ],
-   "impact": "악재",
+   "impact": "혼재",
    "importance": 2,
    "tickers": [
-    "BTC",
-    "IBIT"
-   ]
-  },
-  {
-   "id": "20261201-russia-crypto-ban-unfriendly",
-   "title": "러시아, '비우호국' 투자자 가상자산 매입 6개월 차단",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months",
-   "published": "2026-12-01T10:46:00Z",
-   "added": "2026-12-01T13:26:27Z",
-   "summary": "러시아가 미국·영국·EU 등 비우호국 투자자의 가상자산 매입을 6개월간 막기로 했다. 최근 모스크바 거래소에서 코인 거래가 처음 시작된 직후 나온 조치다.",
-   "why": "러시아 제도권 코인 시장의 외국인 접근이 막혀 글로벌 수급 영향은 제한적일 전망. 제재 회피 경로 차단 성격으로 해석됨.",
-   "markets": [
-    "코인"
-   ],
-   "impact": "중립",
-   "importance": 1,
-   "tickers": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "20261201-openai-20b-round",
-   "title": "오픈AI, 밸류 낮춘 200억 달러 투자 유치 마무리에 난항",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
-   "published": "2026-12-01T12:11:00Z",
-   "added": "2026-12-01T13:26:27Z",
-   "summary": "오픈AI가 기업가치를 낮춘 뒤에도 200억 달러 규모 자금 조달을 마무리하는 데 어려움을 겪고 있다는 보도가 나왔다. AI 투자 과열에 대한 투자자 경계가 커진 흐름이 반영됐다.",
-   "why": "AI 인프라 투자 지속성에 대한 의문은 엔비디아·클라우드·전력 인프라 등 AI 관련주 심리에 부담이 될 수 있음.",
-   "markets": [
-    "미국주식"
-   ],
-   "impact": "악재",
-   "importance": 2,
-   "tickers": [
-    "NVDA",
-    "MSFT"
+    "BNB"
    ]
   },
   {
@@ -223,6 +283,62 @@
    ]
   },
   {
+   "id": "20261201-russia-crypto-ban-unfriendly",
+   "title": "러시아, '비우호국' 투자자 가상자산 매입 6개월 차단",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months",
+   "published": "2026-12-01T10:46:00Z",
+   "added": "2026-12-01T13:26:27Z",
+   "summary": "러시아가 미국·영국·EU 등 비우호국 투자자의 가상자산 매입을 6개월간 막기로 했다. 최근 모스크바 거래소에서 코인 거래가 처음 시작된 직후 나온 조치다.",
+   "why": "러시아 제도권 코인 시장의 외국인 접근이 막혀 글로벌 수급 영향은 제한적일 전망. 제재 회피 경로 차단 성격으로 해석됨.",
+   "markets": [
+    "코인"
+   ],
+   "impact": "중립",
+   "importance": 1,
+   "tickers": [
+    "BTC"
+   ]
+  },
+  {
+   "id": "20261201-skhynix-20pct-3days",
+   "title": "SK하이닉스 3거래일 만에 20%↑…미국 D램 팹 계획 득실 논란",
+   "source": "매일경제",
+   "url": "https://www.mk.co.kr/news/stock/12222416",
+   "published": "2026-12-01T09:40:00Z",
+   "added": "2026-12-01T13:26:27Z",
+   "summary": "SK하이닉스 주가가 3거래일 동안 약 20% 올랐다. 미국 내 D램 공장 건설 추진을 두고 시장에서는 호재인지 부담인지 평가가 갈리고 있다.",
+   "why": "미국 생산 거점은 관세·고객 대응에 유리할 수 있지만 대규모 투자 부담과 수익성 희석 우려도 함께 거론됨.",
+   "markets": [
+    "국내주식"
+   ],
+   "impact": "혼재",
+   "importance": 2,
+   "tickers": [
+    "000660.KS"
+   ]
+  },
+  {
+   "id": "20261201-kr-brokers-hacking",
+   "title": "증권가 연쇄 해킹 NH투자증권까지…한 달여 새 약 9.5만 명 정보 유출",
+   "source": "신아일보",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089878",
+   "published": "2026-12-01T09:00:00Z",
+   "added": "2026-12-01T22:27:05Z",
+   "summary": "NH투자증권이 11월 28~30일 두 차례 외부 공격을 받아 고객 60명과 임직원·협력사 5,042명의 정보가 유출됐다고 밝혔다. 대신·미래에셋·삼성증권 등에 이어 한 달여 새 증권사 유출 규모는 약 9.5만 명으로 집계됐고, 거래소 공시시스템도 공격받았다. 금융위는 대형사부터 연 2회 이상 취약점 점검을 의무화할 계획이다.",
+   "why": "주민번호·계좌번호 유출은 없었다고 하지만 보안 비용 증가와 신뢰 훼손이 증권업종에 부담이 될 수 있다.",
+   "markets": [
+    "국내주식"
+   ],
+   "impact": "악재",
+   "importance": 1,
+   "tickers": [
+    "005940",
+    "006800",
+    "016360"
+   ]
+  },
+  {
    "id": "20261201-kr-digital-asset-hearing",
    "title": "국회 정무위, 3일 디지털자산법 공청회…정부안 등 13개 법안 논의",
    "source": "블록미디어",
@@ -238,6 +354,84 @@
    "impact": "중립",
    "importance": 2,
    "tickers": []
+  },
+  {
+   "id": "20261201-samsung-hbm-price",
+   "title": "삼성전자, 내년 메모리 공급 부족 심화 전망…HBM 가격 150% 인상 보도",
+   "source": "매일경제",
+   "url": "https://www.mk.co.kr/news/stock/12222313",
+   "published": "2026-12-01T08:37:00Z",
+   "added": "2026-12-01T13:26:27Z",
+   "summary": "삼성전자가 내년 메모리 공급 부족이 더 심해질 것으로 보고 HBM 가격을 150% 인상한다는 내용이 보도됐다. AI 서버용 고대역폭메모리 수요가 공급을 웃도는 상황이 이어지고 있다는 판단이다.",
+   "why": "HBM 가격 상승은 메모리 업체 수익성 개선 기대를 키울 수 있으나, 최근 범용 D램·낸드 고정가는 약세라 제품별 온도차가 있음.",
+   "markets": [
+    "국내주식",
+    "미국주식"
+   ],
+   "impact": "호재",
+   "importance": 2,
+   "tickers": [
+    "005930.KS",
+    "000660.KS",
+    "MU"
+   ]
+  },
+  {
+   "id": "20261201-kr-nov-exports-chips",
+   "title": "한국 11월 수출 2배 이상 급증…반도체 수출 265%↑",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+   "published": "2026-12-01T08:27:00Z",
+   "added": "2026-12-01T13:26:27Z",
+   "summary": "한국의 11월 수출이 전년 대비 두 배 넘게 늘었고 반도체 출하가 265% 급증하며 증가를 이끌었다. 메모리 가격 상승과 AI 수요가 반도체 수출을 끌어올린 것으로 풀이된다.",
+   "why": "반도체 중심의 수출 호조가 확인되며 삼성전자·SK하이닉스 등 반도체주와 원화에 우호적인 재료가 될 수 있다. 다만 기저효과·가격 효과 비중은 함께 볼 필요.",
+   "markets": [
+    "국내주식",
+    "원자재·환율"
+   ],
+   "impact": "호재",
+   "importance": 3,
+   "tickers": [
+    "005930.KS",
+    "000660.KS"
+   ]
+  },
+  {
+   "id": "20261201-btc-etf-nov-outflow",
+   "title": "미 비트코인 현물 ETF, 11월 62억 달러 순유출…출시 후 최대",
+   "source": "이투데이",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5eDlQQ2ZnUzZJbjhDVmg3bmE1d3VVdDV6bkZNSXRhTnA1b3F5R1JGS3lLeVpFTm1XZWpYeEdiWEp4UUVkd2hYbmJ4QW12R3JLUFFfcQ?oc=5",
+   "published": "2026-12-01T08:17:00Z",
+   "added": "2026-12-01T13:26:27Z",
+   "summary": "미국 비트코인 현물 ETF에서 11월 한 달간 62억 달러가 순유출돼 출시 이후 최대 월간 유출을 기록했다. 자금 이탈이 비트코인 반등을 제약하는 요인으로 꼽힌다.",
+   "why": "기관 수요 회복 여부가 바닥 판단의 핵심 지표. 유입 전환이 확인되기 전까지는 반등이 제한될 수 있음.",
+   "markets": [
+    "코인"
+   ],
+   "impact": "악재",
+   "importance": 2,
+   "tickers": [
+    "BTC",
+    "IBIT"
+   ]
+  },
+  {
+   "id": "20261201-kospi-4day-rally",
+   "title": "코스피 1.21% 오른 5,284.58…외국인 매수에 4거래일 연속 상승",
+   "source": "산경투데이",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xOWpCcEk4aFo4NzM1bGhRU1EyRV94Z2p2cVVRTDY5YmI2LVJkY1V4UE1Oc0I5RlpnTGw3cDJaNnVCNXhsZ21lVE94Vkx2MDFjUGFrNnZtTlRSSTJGWmt3d1NvdUFIbFFVRk1lX0M5bzjSAXRBVV95cUxNbGFzQUJqaXZpdXBVVmhxbFJzUHhVLU1uUnlPM3ptaWJvRFI1aGFaOVAwdWkxS1I2RGoyX2NsR0dsSm9SUGswN1p5Vms5STdocGNQSy1wUGlGS0dzdW4zLVZyMFRXbUVCREx1U2NhVlBYdXBjeQ?oc=5",
+   "published": "2026-12-01T07:59:00Z",
+   "added": "2026-12-01T13:26:27Z",
+   "summary": "코스피가 1일 1.21% 오른 5,284.58에 마감하며 4거래일 연속 상승했다. 외국인 순매수와 반도체 강세가 지수를 끌어올렸고, 코스닥은 하락해 대형주 중심 장세가 이어졌다.",
+   "why": "증안펀드 가동 기대와 수출 호조가 겹치며 대형 반도체주 위주로 수급이 돌아오는 흐름. 코스닥 약세로 체감 온도는 종목별로 엇갈릴 수 있음.",
+   "markets": [
+    "국내주식"
+   ],
+   "impact": "호재",
+   "importance": 3,
+   "tickers": [
+    "KOSPI"
+   ]
   },
   {
    "id": "20261201-kr-bond-yields-up",
@@ -256,24 +450,6 @@
    "importance": 1,
    "tickers": [
     "KR3Y"
-   ]
-  },
-  {
-   "id": "20261201-binance-freeze-6-5b",
-   "title": "바이낸스, 해킹 연루 주소 2만3,500곳에 65억 달러 동결 명령 전달 보도",
-   "source": "블루밍비트",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5GenBlSVA1ekdPcnFQOHZEYWVGM1RQMHlOX0VhV1haek1EZmt4NFhQbGJNcGpOOHQ3QzNXLXhVZ29ZR3p5X2xxT3lLNTFKWXNm?oc=5",
-   "published": "2026-12-01T11:34:00Z",
-   "added": "2026-12-01T13:26:27Z",
-   "summary": "바이낸스가 해킹과 연루된 것으로 보이는 주소 약 2만3,500곳에 대해 총 65억 달러 규모 동결 명령을 전달했다는 보도가 나왔다. 구체적인 사건 경위는 추가 확인이 필요하다.",
-   "why": "대규모 동결은 시장 유동성·투자심리에 단기 변수. 관련 해킹 규모와 피해 거래소가 확인되면 영향이 커질 수 있음.",
-   "markets": [
-    "코인"
-   ],
-   "impact": "혼재",
-   "importance": 2,
-   "tickers": [
-    "BNB"
    ]
   },
   {
@@ -8431,7 +8607,7 @@
    "id": "20261201-huang-house",
    "date": "2026-12-01",
    "title": "젠슨 황 하원 비공개 질의",
-   "note": "현지 기준 다음 달 1일, 하원 3개 위원회 — 대중국 AI칩 우회 의혹 등(뉴스1) · 뉴스퀵은 12월 2일 의회 증언도 언급 · Heygotrade는 현지 3일(목) 상원 은행위 증언 일정도 전함"
+   "note": "진행 — 황 CEO 서면 진술서 메가스피드 임원을 중국 스파이로 보지 않는다고 밝힘, 엔비디아는 2.7% 상승 마감(블록미디어·이투데이)"
   },
   {
    "id": "20261201-franklin-hype",
@@ -8464,7 +8640,7 @@
    "date": "2026-12-02",
    "time": "00:00",
    "title": "미 ISM 제조업·JOLTS",
-   "note": "11월 ISM 제조업 PMI·10월 구인건수(Heygotrade)"
+   "note": "발표 완료 — 11월 ISM 제조업 55.4로 보합권·고용지수 54.2(2022년 8월 이후 최고), 10월 구인 773.9만 건으로 예상(745만) 상회(Reuters)"
   },
   {
    "id": "20261202-adp",
@@ -8485,6 +8661,12 @@
    "date": "2026-12-03",
    "title": "디지털자산법 공청회",
    "note": "국회 정무위, 정부안 등 13개 법안 논의(블록미디어)"
+  },
+  {
+   "id": "20261203-huang-senate",
+   "date": "2026-12-03",
+   "title": "젠슨 황 상원 은행위 청문회",
+   "note": "현지 3일 예정, 대중국 칩 수출 관련 — 엔비디아 변동성 변수(블록미디어·이투데이)"
   },
   {
    "id": "20261204-ism-services",
@@ -8518,6 +8700,13 @@
    "time": "22:30",
    "title": "미국 11월 CPI",
    "note": ""
+  },
+  {
+   "id": "20261216-cftc-247",
+   "date": "2026-12-16",
+   "time": "03:00",
+   "title": "CFTC 24시간 거래 원탁회의",
+   "note": "현지 15일 13~16시, 코인베이스·골드만·CME 등 참여(Genfinity)"
   },
   {
    "id": "20261218-boj",
