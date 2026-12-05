@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-05T05:45:32Z",
+"updated_at": "2026-12-05T06:45:45Z",
 "keep_hours": 36,
 "feeds": [
 {
@@ -25,7 +25,7 @@
 {
 "feed": "구글뉴스: 코스피",
 "ok": true,
-"count": 90
+"count": 61
 },
 {
 "feed": "CNBC Markets",
@@ -40,7 +40,7 @@
 {
 "feed": "CoinDesk",
 "ok": true,
-"count": 24
+"count": 23
 },
 {
 "feed": "구글뉴스: 비트코인",
@@ -49,6 +49,86 @@
 }
 ],
 "items": [
+{
+"title": "[PQC 논란④] ‘카더라’가 만든 비트코인 급락, 오픈AI 연구원도 “우리 연구 아니다” 부인",
+"url": "https://www.blockmedia.co.kr/archives/1175035?utm_source=general&utm_medium=rss",
+"source": "블록미디어",
+"feed": "블록미디어",
+"cat": "coin",
+"published": "2026-12-05T06:13:51Z"
+},
+{
+"title": "비트코인(BTC) 14% 급락…4만 1,949달러 지킬까",
+"url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBpMXljRWVwVU90U0NFRnEyRGQ3MU1UWTZPcFdwWHZkd21oaE9NOFZKSnEyWVdoaUZ6N2d3anppalNsU0lBcDFENXNB?oc=5",
+"source": "코인리더스",
+"feed": "구글뉴스: 비트코인",
+"cat": "coin",
+"published": "2026-12-05T06:04:30Z"
+},
+{
+"title": "비트코인(BTC) 14% 털릴 때 금은 올랐다…디지털 금?",
+"url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5rS3lXbkp0T2NrQVh4bDR4c1lvR1V0TGNzRXE0OXJ3OTZLV2thdzlRd2ZYRE53SjdwbW50TmVlWkxTcXFtdy11Skl3?oc=5",
+"source": "코인리더스",
+"feed": "구글뉴스: 비트코인",
+"cat": "coin",
+"published": "2026-12-05T06:04:12Z"
+},
+{
+"title": "비트디어, 이번주 비트코인 258.6개 채굴…전량 매도",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11WnRLZm5PM1dnM09OWnloSmI4QTZ2bFNMRVR5N3VtS3RMTkx2cnRSQ1IteEctN0ZtU0kwQ09zVHZ4U0tINUMyanFxY2t3SzZB?oc=5",
+"source": "블루밍비트",
+"feed": "구글뉴스: 비트코인",
+"cat": "coin",
+"published": "2026-12-05T06:03:44Z"
+},
+{
+"title": "\"5000피 붕괴는 과한 조정\"…전문가가 찍은 다음 AI 승부처 [이수의 ETF줌인]",
+"url": "https://www.hankyung.com/article/2026120401056",
+"source": "한국경제 증권",
+"feed": "한국경제 증권",
+"cat": "stock",
+"published": "2026-12-05T06:00:06Z"
+},
+{
+"title": "엔화는 약한데, 왜 지금 엔 캐리를 봐야 하나 [이주영의 시장을 꿰뚫는 기술]",
+"url": "https://www.hankyung.com/article/202612037353i",
+"source": "한국경제 증권",
+"feed": "한국경제 증권",
+"cat": "stock",
+"published": "2026-12-05T06:00:04Z"
+},
+{
+"title": "앵커리지 \"트럼프 미디어 비트코인 수탁한 적 없다\"…SEC 공시와 엇갈려",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkM29KT2VBMU5fTm1KaktJV0RaVUxCVUZuTnd0cllnNTZpa2NJMnhnODZnZmZqSjFuSExLb0pfNUZhU1I1TUdXbldZaTlsTEdY?oc=5",
+"source": "블루밍비트",
+"feed": "구글뉴스: 비트코인",
+"cat": "coin",
+"published": "2026-12-05T06:00:02Z"
+},
+{
+"title": "美 증시, 하루 23시간 거래…7일부터 한국 낮에도 나스닥 거래",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmJVUnVDVldwMi1za3hjUXRxVkJiVnF4bWdJTDdjM0lHeHhkNDliVm5VRTRXQ1UxUjdoM0V4NjNuNEloWkNCVUlRTXFkRjIyMEN1cURQa1ZsakdRbVpmWlVQV2d5QTgzMmdKUDNqMjhpLUdkeHhHZXdxTHV2Q3UyLVRhVjBWd2RkcmlMYnhB?oc=5",
+"source": "조선일보",
+"feed": "구글뉴스: 뉴욕증시",
+"cat": "stock",
+"published": "2026-12-05T05:54:00Z"
+},
+{
+"title": "[시황발자국] 12월 5일(토) 주말 해외 시황 : 엔비디아(-7.81%)·필반지수(-6.40%) 급락! '오픈AI 매출 둔화·회계 보고서 지연·고용 쇼크' 3중 악재 심층 분석",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQekRTaHJuRFBQR3VfMURvLS1pd3JJVlRNamtwdkgtZEFqV0NOZVgyMzBTT3gzQ2NWMkhQcF9weXBXQzU3R1dDbzU3X0lyWWF6c1Zxbkk5SFBSb3FjNzhiUDN5UzBoUW5HZlluOWV6aHFvaXVESklyQVp2MnJ0WmZBMnhwTGxLSnN0?oc=5",
+"source": "네이버 프리미엄콘텐츠",
+"feed": "구글뉴스: 뉴욕증시",
+"cat": "stock",
+"published": "2026-12-05T05:47:00Z"
+},
+{
+"title": "[자막뉴스] 비트코인 급락에 유통량 58% 손실 상태…커지는 'AI 암호 무력화' 공포",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tbnY0MGs3X3l3OWlLb1dkUWVMWHMyX1VMbDhaNVhORGpnZ2JSV0ExbzRCeWYxUy1hZ1pqY2FNR19CTUcybjNvel84Sk5iYnctRHQzZjJXNjNEdXlfanJHUHQ1Slo5TVpRUFHSAWZBVV95cUxQa0g0QXJiVEtXWVgtTXNDQU54VHZLSVRQWmxpTXNvU2ZmUnRLZ25yVUViU29fRHp4cEZEVldzeFVmT3hyUGVTZ0E2X0VUanlpZ1ZGcmJxMkFVcGY1cENBZ1dyTWhiLWc?oc=5",
+"source": "SBS 뉴스",
+"feed": "구글뉴스: 비트코인",
+"cat": "coin",
+"published": "2026-12-05T05:36:16Z"
+},
 {
 "title": "비트코인캐시(BCH) 대폭락! 양자컴퓨터 쇼크에 장중 22% 가격 변동",
 "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1TbWZBRFloWjNaZ0tNNzBsM0wtdkh4ei1pQmExbDVQUk13WmNDLVdXZUdyVnE4dWZXVXNRekZ5N2k3Skl2RFNHMVR3?oc=5",
@@ -146,12 +226,36 @@
 "published": "2026-12-05T05:00:00Z"
 },
 {
+"title": "비트코인 급락에 국내 거래소도 긴장…거래 위축·투자심리 악화 우려",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xTnJHX2RHVnFXNERRbGFIM1RPVXFlb1VfUnRZUllsOEg1bkw0SkhsWVludFNkOXMwRW5HQ3ZGWE1qZk4wRGdzU1dwM3Vhb2RZYmM4clRFSU54eU9ZbUdEbndFODhzZjk4VlHSAW5BVV95cUxQelZsUThUb3ZzRXZQWTgzdE91ZW1ZSU9TczU2VklhYnh1dW96RnhfcTRRNjRFYlQ5bS1DZS1SZTFVMmZxaWtwRGhwUWRHVkd3MnhfeUlHUXIyR01HVU9UZlJLdm9CTUJFeVkzWUw1QQ?oc=5",
+"source": "파이낸셜투데이",
+"feed": "구글뉴스: 비트코인",
+"cat": "coin",
+"published": "2026-12-05T04:59:25Z"
+},
+{
 "title": "AI 암호위협에 비트코인 5만달러 아래로 추락…2년 4개월만",
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HX2VWSmkzNUVRdy05cG9WSEpiOUlIN3pWemdmeGhFamNjUVM4NnVONGw5Y1VKMHpWTDJWckloYTlhWG1tak1QRExBZTJONmNLNk1lVGRIaEYxU3VPREF5bEhrcHl3eGVI?oc=5",
 "source": "www.ebn.co.kr",
 "feed": "구글뉴스: 비트코인",
 "cat": "coin",
 "published": "2026-12-05T04:37:02Z"
+},
+{
+"title": "스페이스X·테슬라 합병 - 뉴욕증시가 본 호재·악재 직설 > 공모가 밑돈 스페이스X = 테슬라 합병 손익 계산서 폈다",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEXzFOd2hkVXZlb3ZwWUh6a0lHSk10bGJ6SHBvZUFUQ0R4aTVOY21qU09fTGVNbFJ6em9UWmdoNUdXODVzQnczeTV5SkkwTExhX1lQRklYRWF4QVc2d2dpYjR1emprOTFmSGZlalFrY3poSm9yTVE?oc=5",
+"source": "데일리머니",
+"feed": "구글뉴스: 뉴욕증시",
+"cat": "stock",
+"published": "2026-12-05T04:16:10Z"
+},
+{
+"title": "‘오픈AI 암호 해독설’ 확산 속 비트코인·양자컴퓨팅주 급락…오픈AI 연구원 부인",
+"url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5qLVBvZ1FSaUlvQmZxS2JBNnY0a2EwR183MFgtRnNHWndocnRLdWo5RkR4VTRrbFV2a3g3T3oxWG1Na1BCeVNveA?oc=5",
+"source": "플래텀(Platum)",
+"feed": "구글뉴스: 비트코인",
+"cat": "coin",
+"published": "2026-12-05T04:13:45Z"
 },
 {
 "title": "비트코인 4만5000달러도 붕괴…“AI 해킹 공포”에 전 세계가 던졌다",
@@ -186,14 +290,6 @@
 "published": "2026-12-05T03:36:43Z"
 },
 {
-"title": "AI 암호위협에 비트코인 5만달러 붕괴…2년 4개월 만에 처음",
-"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0ydWhROERZNy1RU2diS1FreXhoSzZOWnVtSVN0UW1zWVBNZU1mTU1iSVBiZGozMXhoLUJPUHo5WjZXaW41R1N3VXhhX1NMNDkwZTA2ZlNWU0Z3Sml5WTJTVkFCam8xQmM?oc=5",
-"source": "공감신문",
-"feed": "구글뉴스: 비트코인",
-"cat": "coin",
-"published": "2026-12-05T03:28:52Z"
-},
-{
 "title": "뉴욕증시 일제히 하락…엔비디아·오픈AI에 무슨 일이",
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yWDM0UVZpb0dxaTZDVndLbWRPSXk3MEFnQkNabFNHa3VqZ2RPT1R6UmtYNGRFYUU4eDF1cVY3UUpvdGdtRkJJU3RmdV90V28xWGttZA?oc=5",
 "source": "JTBC",
@@ -216,14 +312,6 @@
 "feed": "구글뉴스: 비트코인",
 "cat": "coin",
 "published": "2026-12-05T03:24:56Z"
-},
-{
-"title": "비트코인 4만달러대 추락…AI發 암호 공포",
-"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZQ0pWMDRQN2RDNGpJUVk0X0NOLUJKS3BRQndsbENIOWItTXF3bVN6djBhOXBNNC1NdENFWS1YeUdLQllONlgyRTBTYkl2Wm9BRW84Z2NNaEdfNFVIcDhYMkhaQTg3U0V3SkHSAWpBVV95cUxQWUNKVjA0UDdkQzRqSVFZNF9DTi1CSktwUUJ3bGxDSDliLU1xd21TenYwYTlwTTQtTXRDRVktWHlHS0JZTjZYMkUwU2JJdlpvQUVvOGdjTWhHXzRVSHA4WDJIWkE4N1NFd0pB?oc=5",
-"source": "센트럴경제",
-"feed": "구글뉴스: 비트코인",
-"cat": "coin",
-"published": "2026-12-05T03:24:07Z"
 },
 {
 "title": "비트코인 6000만원선 위태…기관 마진콜 확산에 연쇄청산 우려",
@@ -258,6 +346,22 @@
 "published": "2026-12-05T03:17:55Z"
 },
 {
+"title": "美 증시 하루 23시간 열린다…서학개미, 낮에도 미국 주식 거래",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIdjdUNURHOXdhaV9TQlZJeGxGLVA5ZndCM2RqdDVfTi1PQTZ1QUJDZjFNeTFBenYzUGo2SkhSaXdtZUY0YzBWRjQ2RXhfVnd0N3o0NFFScERGTDcwbjdZ?oc=5",
+"source": "MTN 머니투데이방송",
+"feed": "구글뉴스: 뉴욕증시",
+"cat": "stock",
+"published": "2026-12-05T03:16:23Z"
+},
+{
+"title": "비트코인 4만달러대 추락…AI發 암호 공포",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCd0JZd0F0d05aVFFack1pUkh5QVZSdjBxdzYwX21kYzdUZUxXYS0xMjlKOXdOcnpSdzBKdXJ6Z1h3aDBfdHVRM3l2YnkzdWYtR09CTFgzWHBqX2N2VGcxQXNFU2Zwd9IBakFVX3lxTFBZQ0pWMDRQN2RDNGpJUVk0X0NOLUJKS3BRQndsbENIOWItTXF3bVN6djBhOXBNNC1NdENFWS1YeUdLQllONlgyRTBTYkl2Wm9BRW84Z2NNaEdfNFVIcDhYMkhaQTg3U0V3SkE?oc=5",
+"source": "센트럴경제",
+"feed": "구글뉴스: 비트코인",
+"cat": "coin",
+"published": "2026-12-05T03:13:14Z"
+},
+{
 "title": "AI발 암호체계 붕괴 우려에 비트코인 급락…5만 달러 선 무너졌다",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGRG1TT0tzMzRZakFCOGlITGctdS0wSV9UUHFSYU9CSE5kd2c2UDN4OF9qUlBVRFRtV1dnTWtMZFlxRHBLN1VfaHNYTTl2dGl4d25LdjMxZHJoTjFtMU0yTdIBeEFVX3lxTE5LVk16Nm5QaEFwRnI2UUVsNC1mejdsS0dCbVFIaVFZaWxfalltWU0wMEZDM1ZFQndkZHl0U01OS1BqcmVUQVVNMERBd0V0M3JIM2ZEemVoV3JrM2c3OUpHaDZ0X0FMZThrMng0UXhnQ0FrVEhkMGZEdw?oc=5",
 "source": "뉴시스",
@@ -266,7 +370,7 @@
 "published": "2026-12-05T03:11:00Z"
 },
 {
-"title": "AI·양자 공포에 무너진 비트코인 4.3만달러대로 추락…테더는 시총 2위",
+"title": "'양자 공포' 비트코인 4.3만달러대로 추락…테더는 시총 2위",
 "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMDBYbTYtZ3lyQTZQYmd1TWprdGRmQ2YtVXp0eXQyUXQwSGttYnluMTk3eExkZUhZb2UzVzdqYWNEdjFsZi0wb0xlMEtKNk1JelFUbUtHZ3lkMmVlQzFMQ29zS0htNnZJSVZEcjJKV3F4X1lkcUhFd0ZKV1VMQkpNMA?oc=5",
 "source": "이데일리",
 "feed": "구글뉴스: 비트코인",
@@ -296,14 +400,6 @@
 "feed": "구글뉴스: 뉴욕증시",
 "cat": "stock",
 "published": "2026-12-05T02:50:44Z"
-},
-{
-"title": "비트코인 급락에 유통량 58% 손실권…보유 지갑 43%도 손실",
-"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNcXVCTzZabW9ZX0tlX2g3SExuTHBHbUpKQjJFYUZoc2dtbUpNMTlpQ3R5aTBYRUxYTzc2M0hBcm1QNjhmUHZ2Tk5nWmZwaXBXVTc4ZlpfdFVxcGxlR1hHV2MzeW53ZGNBTnlDNNIBcEFVX3lxTE5SNkNPZHY3WDNLT0pKVTlja0lPYlI0V2FGT0VoSjNXTlZxQWpkd2xfX253eEpJQ0JvQjBwREh1Wk16eTVueUh4bkJNVTA0YTk5QXRWVmN5clBxYUlRbW5MdnhubG5kbTluQzloTkxCc2U?oc=5",
-"source": "글로벌경제신문",
-"feed": "구글뉴스: 비트코인",
-"cat": "coin",
-"published": "2026-12-05T02:48:39Z"
 },
 {
 "title": "AI 암호체계 위협에 비트코인 5만달러 붕괴…2년 4개월 만",
@@ -378,14 +474,6 @@
 "published": "2026-12-05T02:26:56Z"
 },
 {
-"title": "비트코인은 멀쩡하다…'과도한 공포' 샘슨 모우 반박",
-"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJb2tjUjg0bVJ4WFFVYkItaHZlN1NYR0YzTGFYLUE1WFVqRkxhM1FBVjNuYjVORlpRS2duaW0zNVpGcHNRXzJ5UDhsSnFBZ19xRC1Gc2pOaFowaU9oc0FtTkZMNHRGOVROSnFwLTlBc2JpUDA?oc=5",
-"source": "디지털투데이",
-"feed": "구글뉴스: 비트코인",
-"cat": "coin",
-"published": "2026-12-05T02:23:45Z"
-},
-{
 "title": "비트코인 · 엑스알피 폭락에 마진콜 확산⋯메이플파이낸스 CEO “차입자들 모두 대응 중”(종합)",
 "url": "https://www.blockmedia.co.kr/archives/1175007?utm_source=general&utm_medium=rss",
 "source": "블록미디어",
@@ -394,17 +482,9 @@
 "published": "2026-12-05T02:20:44Z"
 },
 {
-"title": "테더 CEO \"사토시 비트코인은 궁극의 양자컴퓨팅 시험대\"",
-"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IUUQwYTVxTnNiYXdyaEV3NEg3elRVd0dtSE5GeTlISVFwcld0bUoxVWROV3lFRkRmZG5LNXJzYnQ1RFVsRW9PY2t4Uk1qempqTTljNkp6akIxdXQxOVIxaW5rX2dIeC1idDlVWnBvazJyeEU?oc=5",
-"source": "디지털투데이",
-"feed": "구글뉴스: 비트코인",
-"cat": "coin",
-"published": "2026-12-05T02:20:38Z"
-},
-{
 "title": "'황 리스크'에 출렁…AI주 급락에도 S&P 500 주간 보합",
-"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4cXJsZ2dwSGVUZlF5QjVnWU5xdXFBSkdTd3hIWE52Sl9TamtpcXV5SzVMMUVBZ2RYbGMzanlyMnE2eHhTQlMyRG5WN0hzdEtsUXpMRXJReHM4NFBCNmN4UdIBYEFVX3lxTFB4cXJsZ2dwSGVUZlF5QjVnWU5xdXFBSkdTd3hIWE52Sl9TamtpcXV5SzVMMUVBZ2RYbGMzanlyMnE2eHhTQlMyRG5WN0hzdEtsUXpMRXJReHM4NFBCNmN4UQ?oc=5",
-"source": "연합뉴스",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uTVRtTjdldHJTaktSNTNxUUV6UTlpc0lHTkdGSHNIQjQwY3N3SU5QYVJhWG1vLXVSalhCNVpRNU5qRWRBM2M1N2JXYVpOLUR6UV8ydTE1ejloV0lzaXlGcFBGQmpPOUh4QWtzcHNkRm5UVTBJ?oc=5",
+"source": "연합뉴스 한민족센터",
 "feed": "구글뉴스: 뉴욕증시",
 "cat": "stock",
 "published": "2026-12-05T02:16:41Z"
@@ -451,19 +531,11 @@
 },
 {
 "title": "[그래픽] 미국 뉴욕증시 주요 반도체주 하락률",
-"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qTFp6cktobXpuSnBOc1YzYms3Zk8xaUxMeWFyam84SExPOGljRjB0R19qN1hKOHBjQnp6NFk4TkpScVdvVHRObmFpeFdIdlhYTHRqWnFqNjhMaklPRF9naExwWktzZXlheGwzb3ZNdndvd3R2?oc=5",
-"source": "연합뉴스 한민족센터",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16U01Lc0tJZXVvM2FoVnRHZkhHcXlKMUtrVXI4WnY0YXU1RU5TcHBoaHNYSHgzZTVmYlJNUFk4MlNGZUdBWUdmQ1pqT19PaEQxbXp2UkRyOVRCV0XSAWBBVV95cUxQc05tN0VwRU1OQmN4cUhNZWJqYVhFandPbDJvQmZKemZSMV9XcTE4X25TajJxX3loYnFmVkxfXzM4MnV2Vi1oRWRNT2xsWmtqbE84bHBnYi0taEFIWGhqMFg?oc=5",
+"source": "연합뉴스",
 "feed": "구글뉴스: 뉴욕증시",
 "cat": "stock",
 "published": "2026-12-05T02:07:47Z"
-},
-{
-"title": "비트코인 흔든 양자 위협…합의 늦어지면 가격 부담 장기화",
-"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTSVVxWXpnZFlMWUFyMjFWYUhaRE9Kb0lSTEZYM0RmQWFtMHBhZWUweVoySjNxcGRXYU5UUWFKa0p2WWRSZmN6dmlMZzFIanJDamlwYVVEMk1aYVVwMG12YTVUaGxDYWZqSTlLUnVMdnoyYjA?oc=5",
-"source": "디지털투데이",
-"feed": "구글뉴스: 비트코인",
-"cat": "coin",
-"published": "2026-12-05T02:07:29Z"
 },
 {
 "title": "\"AI 때문에 반토막 났다\"…비트코인 '패닉셀', 보유 지갑 43%가 '마이너스' 났다",
@@ -786,6 +858,14 @@
 "published": "2026-12-05T00:32:41Z"
 },
 {
+"title": "AI·양자컴퓨터 보안 위협에 비트코인 5만달러 붕괴…2년 4개월 만",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mWm5nWkMzNG01bDBNVVlHWm43d1VyZ0VnMFdCM3FtaWltRTQxc0cyVXRaNk5KUmVESHVkVTV1VU1kY19fRzVWU3JTeFdtRDJ5eVNaQ2lwQ3hvSUM1ZHI1aw?oc=5",
+"source": "아시아경제",
+"feed": "구글뉴스: 비트코인",
+"cat": "coin",
+"published": "2026-12-05T00:24:44Z"
+},
+{
 "title": "[속보] 비트코인 '5만달러 붕괴' 이어 4만5000달러도 깨졌다",
 "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rVW1vY3ZZcjVHQ3NRQmN4QzFOWC1GSmJWc0NoTWZkUDZZNWNxWVpsZkhaQXI0WTdyRDdiQVA3VFRaSGdBVEE0Qkd0dUpYOS1TVGlpS0oza2duSnBLbzk1clh3bEpwb3NlM28zMnppVU5CNFBLdE1UZVhiQdIBgAFBVV95cUxPVHV5aDdqd0Z5NExPT2ZnVkxLekh2YnJ0SkRsSlQtTTFrUWQ1emlOdFY3OEloRGZJLTU1Tld5MTh1aUxpT3BfeWNaZ25tUEpHTjNzVnNURUdqdlUxVnFOd3NCZGR5cHpJQVluYUNvMC1qZEhDU3BKc3B4UkhzcllkTg?oc=5",
 "source": "뉴데일리",
@@ -802,7 +882,7 @@
 "published": "2026-12-05T00:20:48Z"
 },
 {
-"title": "[속보] 비트코인 급락에 투자자 '비명'…28개월 만에 5만달러선 깨져",
+"title": "비트코인 폭락에 투자자 '비명'…28개월 만에 5만달러선 깨져",
 "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tcWI2MHZ1elJ0TGU3N0Q5emxCSk9IWTJRTVZUT0pDaU93ZnJoY21TV19lMU9QWVF5b3JqTnpVWmY5UVl3NkZmNjVabnh2R2NyWjNRa3ZvWFJXR01yT2dKTEJn?oc=5",
 "source": "이코노미스트",
 "feed": "구글뉴스: 비트코인",
@@ -818,14 +898,6 @@
 "published": "2026-12-05T00:13:22Z"
 },
 {
-"title": "[뉴욕증시] 엔비디아·오픈AI 악재…나스닥 2.37% 급락",
-"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FVFp4VjI1cDJnU2ZxODFfaTBVRkh0bklCc3BLS2pqTFFpOGEzQ2J5SzBPUkJSR0t3a2RTVE15akNKclBOR1NRMGRMZ1kzeTVBcE1BOGNEdlFEamt5ejJHQmR5WjRCRGM?oc=5",
-"source": "자본시장뉴스",
-"feed": "구글뉴스: 뉴욕증시",
-"cat": "stock",
-"published": "2026-12-05T00:09:15Z"
-},
-{
 "title": "안산시, 내년 8국 체제로 첫 조직 개편…미래산업국 등 신설",
 "url": "https://www.yna.co.kr/view/AKR20261204135900061",
 "source": "연합뉴스 경제",
@@ -834,36 +906,12 @@
 "published": "2026-12-05T00:09:00Z"
 },
 {
-"title": "비트코인, 양자 쇼크에 휘청⋯ 월가가 주목하는 ‘승자와 패자’",
-"url": "https://www.blockmedia.co.kr/archives/1174936?utm_source=general&utm_medium=rss",
-"source": "블록미디어",
-"feed": "블록미디어",
-"cat": "coin",
-"published": "2026-12-05T00:08:17Z"
-},
-{
 "title": "뉴욕증시, 엔비디아·오픈AI 악재에 일제 하락…나스닥 2.37%↓",
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpVU4zMVB6VE1oSlZvd1VHX1ZQRkplbkRYODVFMDZDekN0bGxZa1BrY1NnRGJiRWlVLWlDLUxjbm5wd2VfeDVQY3ZfMVpfTk5tTUJTWWJhX19JU3lIQ0JqNHpyZ0pQMG5J?oc=5",
 "source": "www.ebn.co.kr",
 "feed": "구글뉴스: 뉴욕증시",
 "cat": "stock",
 "published": "2026-12-05T00:08:03Z"
-},
-{
-"title": "비트코인 5만 달러 붕괴…AI발 암호화 위협에 6% 급락",
-"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jQW1hREl6RW5Ncjk1TnB0MGp1THNNV1pVQjhRRk9GTmZTRDRPdXRvTExjbGRSMVJrRElEcllWc2xyMkpMb2ZRYjNhWW1MMnVqamtjTTB1YzE3YnM5WDM3UDlLNzRUZ2ZiYUw4RF9OUFrSAXRBVV95cUxNU0hLbDNBdGw5b3QwbWdTNFBmYUF6Rk5KY29GdWlUNVcxSlFpMWJ5ZEdiMmxETlZMZUFyT1NGVGJsTXR0SnhTb0s4NmgzUERHemJsR0tHZ2hRUmZmc09CSm9mVHlZdGJFTWtfeHRwMm5NN3VNNw?oc=5",
-"source": "산경투데이",
-"feed": "구글뉴스: 비트코인",
-"cat": "coin",
-"published": "2026-12-05T00:03:22Z"
-},
-{
-"title": "비트코인 4만5000달러 붕괴…대량 투매에 알트코인 줄줄이 급락",
-"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpUFlVN1Vnb3NPUGNZQkZubko3blJHME9POW1KQ19GeDN0SExuZkxpUmQxSHcxel93RGJaREkxR0FfLUhHWWV0bUp3d2VabENtYzZuZ0FmNjFXVDNiODdzeGgtR2ZwV1A3eDZkakdPR3c2YUU?oc=5",
-"source": "디지털투데이",
-"feed": "구글뉴스: 비트코인",
-"cat": "coin",
-"published": "2026-12-05T00:00:39Z"
 },
 {
 "title": "\"딸에게 아파트 물려주려 했는데\"…재건축 앞두고 무슨 일이",
@@ -880,14 +928,6 @@
 "feed": "연합뉴스 경제",
 "cat": "stock",
 "published": "2026-12-05T00:00:02Z"
-},
-{
-"title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-"url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
-"source": "CoinDesk",
-"feed": "CoinDesk",
-"cat": "coin",
-"published": "2026-12-04T23:59:34Z"
 },
 {
 "title": "[뉴욕증시] 겹악재 '혼돈의 AI', '속슬' 20%↓···엔비디아 8%↓·앤트로픽 4%↑",
@@ -946,20 +986,20 @@
 "published": "2026-12-04T23:33:27Z"
 },
 {
+"title": "비트코인 급락에 유통량 58% 손실권…보유 지갑 43%도 손실",
+"url": "https://www.yna.co.kr/view/AKR20261204162200002",
+"source": "연합뉴스 경제",
+"feed": "연합뉴스 경제",
+"cat": "stock",
+"published": "2026-12-04T23:33:00Z"
+},
+{
 "title": "통합논의 공식화에 부산·경남은행 미묘한 입창 차이",
 "url": "https://www.yna.co.kr/view/AKR20261204096100051",
 "source": "연합뉴스 경제",
 "feed": "연합뉴스 경제",
 "cat": "stock",
 "published": "2026-12-04T23:30:00Z"
-},
-{
-"title": "[뉴욕증시] AI 수익성 우려에 기술주 급락…나스닥 2.4% 하락",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TWm5vSDR4U1VZYlM3YTVEVVJGVm9NUThsTG1oMTBfOXBjcXJScndiVzVGTUVBSXBiSkNoU2ljYnJNTjh0Z3A4T2phSzlqd3J5ZnBWZ0I1SlY0Tnp5UTM4cUJKREdOMXRGX1dz0gFvQVVfeXFMTWxlMS1ta1RrRE5QdGhBWllCWnZqa2ZNWkloZGlCbjA1NzRUUXhWUnl1cVpsN1R3ellkNDVBcUE5alFIelhSRUxKQms1c2FqcndselF6MklOXzJHVXhZdkpEUzNGVm9KaHdMQU9YZXZr?oc=5",
-"source": "뉴스로드",
-"feed": "구글뉴스: 뉴욕증시",
-"cat": "stock",
-"published": "2026-12-04T23:20:52Z"
 },
 {
 "title": "뉴욕증시, 엔비디아·오픈AI 악재로 하락…나스닥 2.4%↓[투자360]",
@@ -1034,6 +1074,14 @@
 "published": "2026-12-04T23:00:06Z"
 },
 {
+"title": "[뉴욕증시] 엔비디아·오픈AI 악재…나스닥 2.37% 급락",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FVFp4VjI1cDJnU2ZxODFfaTBVRkh0bklCc3BLS2pqTFFpOGEzQ2J5SzBPUkJSR0t3a2RTVE15akNKclBOR1NRMGRMZ1kzeTVBcE1BOGNEdlFEamt5ejJHQmR5WjRCRGM?oc=5",
+"source": "자본시장뉴스",
+"feed": "구글뉴스: 뉴욕증시",
+"cat": "stock",
+"published": "2026-12-04T23:00:00Z"
+},
+{
 "title": "[다음주 경제] 경상흑자 신기록 이어갈까…미국 또 금리 올리나",
 "url": "https://www.yna.co.kr/view/AKR20261205016000002",
 "source": "연합뉴스 경제",
@@ -1088,14 +1136,6 @@
 "feed": "구글뉴스: 뉴욕증시",
 "cat": "stock",
 "published": "2026-12-04T22:36:00Z"
-},
-{
-"title": "스노우플레이크, 뉴욕 증시서 3.36% 상승 마감",
-"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaRXRnNWsyRzZEN1oycmdLSXJwMnFyY2dMZWl0b2laOURXZm1wR21EOWpKMGpiQXQ3eld6Q1pSZUg0MGNmLUhPN3dueVNxZVdqc3Nz?oc=5",
-"source": "شبكة تواصل الإخبارية",
-"feed": "구글뉴스: 뉴욕증시",
-"cat": "stock",
-"published": "2026-12-04T22:32:02Z"
 },
 {
 "title": "[US STOCK BRIEF]엔비디아 8% 급락·AI주 투매",
@@ -1208,46 +1248,6 @@
 "feed": "구글뉴스: 뉴욕증시",
 "cat": "stock",
 "published": "2026-12-04T21:57:00Z"
-},
-{
-"title": "포드 모터 컴퍼니, 뉴욕 증시서 5%대 상승 마감",
-"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iVEhQMHJIYm9fdXB5RnBpWHVxb0VMVTRhOTNibUZGWmR0TWxLbm5lejltTDZqNTVFOWdNWHNhSHpBNDZoc1JzZHF0VTdISlMxX2Jr?oc=5",
-"source": "شبكة تواصل الإخبارية",
-"feed": "구글뉴스: 뉴욕증시",
-"cat": "stock",
-"published": "2026-12-04T21:56:03Z"
-},
-{
-"title": "엔비디아·오픈AI 겹악재에 비명…나스닥 2.37% 급락[뉴욕마감]",
-"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JRHdLUUx1WURNVGRZVTNKZTZUVXNjREwxaU9jUjFuRkxFcWp0QzhLa0xSWXlIQl9LQVlXdEFNek1JcjlWN2FyUlVMaFp6clV3SEhRRURTZlF5X2l5YjBydzZ0ZVZJbjE10gFuQVVfeXFMTUxyNExSOWhhaERKTjZPNF9zeXhPU3RlYTd4RE9xWnNsRm0wcE5vbGZOZVhBenRRajNuWUpaSzUySUdtanMxTnQwQnhWUElLekJnV2l3a0RGM2x3UDZEd1FFQ1J6ampDeGZGeGZjc1E?oc=5",
-"source": "머니투데이",
-"feed": "구글뉴스: 뉴욕증시",
-"cat": "stock",
-"published": "2026-12-04T21:54:13Z"
-},
-{
-"title": "뉴욕증시, 엔비디아 등 반도체 약세에 하락 마감…나스닥 2.4%↓",
-"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lM0FSYkVuV2JIbE1zeURZcjJzSjBucUNGWFd3U3ZOQnRzb25PN014di1GTlQ3c2pnTVE1VXFMUUIyOVpwSnNqSXVpc3IzOVllTzM4aWpUWXZMV3Ff?oc=5",
-"source": "뉴스핌",
-"feed": "구글뉴스: 뉴욕증시",
-"cat": "stock",
-"published": "2026-12-04T21:53:00Z"
-},
-{
-"title": "나스닥, 엔비디아·오픈AI 악재에 2.4% ↓...비트코인 5만弗 붕괴 [데일리국제금융]",
-"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOZzBudmVuU0Y4eGx1ZmVkSlo3RGNDeGxSbkJsLUpNNl9OVVpqRld3bm4zXzRNVnpTSmpoWW5BU2psSE9vUVBtYnNFZGRVX2d1SXc?oc=5",
-"source": "서울경제",
-"feed": "구글뉴스: 뉴욕증시",
-"cat": "stock",
-"published": "2026-12-04T21:50:07Z"
-},
-{
-"title": "뉴욕 증시, 엔비디아·오픈AI 겹악재에 동반 하락 마감",
-"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45TWN5UWpZQllBMENjLTI2S1hPSHRPb1hIRDRJLU1Lb0NacmM0U2VsT2M2TkpzSE5UaF9HSXprMEg0UGhKS19IelBwbEp5TXdzV2lDWnVJZGd6Y3J5X2t2bUk4LVdYM2hROHhMaW5ETHRqbFZQSWc?oc=5",
-"source": "YTN",
-"feed": "구글뉴스: 뉴욕증시",
-"cat": "stock",
-"published": "2026-12-04T21:48:00Z"
 }
 ]
 }
