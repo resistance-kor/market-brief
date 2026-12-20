@@ -1,18 +1,96 @@
 {
  "meta": {
-  "updated_at": "2026-12-20T13:37:48Z",
-  "headline": "비트코인 4.6만 달러대 재하락·극단적 공포 지속…21일 앤트로픽 나스닥100 편입·23일 PCE·이란 원유 환적 위협이 변수",
+  "updated_at": "2026-12-20T22:22:32Z",
+  "headline": "주말 이란 유조선 공격·바스라 선적 차질에 美 상원 칩 수출통제 법안 통과…21일 앤트로픽 나스닥100 편입, 23일 PCE 대기",
   "bullets": [
-   "비트코인은 4만6,355달러로 4.7만 달러를 내줬고 공포·탐욕 지수는 13이며, 30일 순실현손실은 149만 BTC로 2011년 이후 최대입니다(prices.json·alternative.me·CryptoQuant).",
-   "오픈AI의 타원곡선 수학 논문이 코인 보안 우려를 다시 불렀지만, 개인키 복원과는 무관하다는 분석이 나왔습니다(crypto.news).",
-   "21일 앤트로픽·GM·힐튼 등 5종목이 나스닥100에 편입되고, S&P500 7,301.33·나스닥 24,888.18로 주간 3%대 상승한 상태입니다(FinanceFeeds·prices.json).",
-   "코스피 5,150.48에서 맥쿼리는 삼전·하이닉스 2년 선행 PER 약 2배라며 이익 하향 폭을 관건으로 봤고, 중국 빅테크의 메모리 장기계약 축소 추진이 부담입니다(파이낸셜뉴스·비즈니스코리아).",
-   "10년물 4.979%·달러인덱스 106.29·원·달러 1,347원·WTI 80.69달러이며, 이란이 원유 선박 간 환적 감시 강화를 경고했습니다(prices.json·The National).",
-   "21일 12월 1~20일 수출, 23일 미 PCE(근원 3.3% 예상)·공공기관 이전 명단, 25일 성탄 휴장·비트코인 옵션 만기가 다음 변수입니다(Antigua News·디지털타임스)."
+   "미 상원이 AI 칩·반도체 장비의 중국 등 수출 차단과 칩 위치 추적을 담은 S.6088 법안을 통과시켜 하원으로 넘겼습니다(TechCrunch).",
+   "이란 혁명수비대가 유조선 4척 폭발을 주장했고 이라크 바스라는 드론 공격에 원유 펌핑을 일시 중단해, 직전 종가 80.69달러인 WTI의 주초 흐름이 주목됩니다(Euronews·The Star·prices.json).",
+   "21일 앤트로픽(18일 155.07달러 마감) 등 5종목이 나스닥100에 편입되며, S&P500 7,301.33·나스닥 24,888.18에서 월가의 내년 S&P500 목표는 8,700~9,000입니다(StockAnalysis·Benzinga·prices.json).",
+   "코스피 5,150.48에서 외국인은 이달 11거래일 연속 13조 원 넘게 순매도했고 그 약 76%가 삼성전자·SK하이닉스였습니다(SBS Biz·prices.json).",
+   "비트코인 46,830달러·공포탐욕 13 속에 세일러는 8주 연속 매수를 시사했고, 스트래티지 평가손은 약 247억 달러입니다(Bitcoin.com·prices.json·alternative.me).",
+   "10년물 4.979%·달러인덱스 106.29·원·달러 1,344원이며, 23일 PCE(근원 3.3% 예상)·3분기 GDP 확정치, 25일 성탄 휴장·비트코인 옵션 만기가 다음 변수입니다(Kitco/로이터·prices.json)."
   ],
   "schedule": "매일 07:19 · 22:19 (KST)"
  },
  "articles": [
+  {
+   "id": "20261220-senate-chip-export-bill",
+   "title": "美 상원, AI 칩·장비 대중 수출 차단 법안 통과…칩 위치 추적 의무화, 하원으로",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+   "published": "2026-12-20T21:05:00Z",
+   "summary": "미 상원이 AI Overwatch Act·Chip Security Act·Match Act 내용을 묶은 S.6088 법안을 통과시켰습니다(CNBC 인용, 만장일치). 중국·이란 등 적성국에 최고 성능 AI 칩과 반도체 장비 판매를 막고, 기업이 첨단 칩 위치를 추적하도록 하는 내용이며 하원은 이르면 현지 월요일 다룰 수 있습니다.",
+   "why": "젠슨 황 CEO 관련 논란 뒤 나온 입법이라 엔비디아 등 AI 칩·장비 업체의 중국 매출 제약 우려가 커질 수 있습니다. 하원 처리 여부와 최종 문구 확인이 필요합니다.",
+   "markets": [
+    "미국주식"
+   ],
+   "impact": "악재",
+   "importance": 2,
+   "tickers": [
+    "NVDA",
+    "AMD"
+   ],
+   "added": "2026-12-20T22:22:32Z"
+  },
+  {
+   "id": "20261220-benzinga-week-targets",
+   "title": "월가 내년 S&P500 목표 8,700~9,000…이번 주 PCE·3분기 GDP 확정치가 산타랠리 시험대",
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64327378/dow-jones-and-sp-500-weekly-outlook-will-the-santa-claus-rally-continue",
+   "published": "2026-12-20T20:50:00Z",
+   "summary": "벤징가는 S&P500이 이달 고점 대비 12% 넘게 밀렸다가 지난주 반등했다며, 골드만·모간스탠리·바클레이즈 8,700, UBS 8,900, 도이체방크 9,000 등 내년 목표치를 소개했습니다. 수요일(현지) 11월 PCE는 헤드라인·근원 모두 3%를 웃돌 것으로 예상되고, 3분기 GDP 확정치(직전 추정 4.3%)도 함께 나옵니다.",
+   "why": "물가가 3%대에 머물면 연준 추가 인상 기대가 유지돼 반등 지속성을 제한할 수 있습니다.",
+   "markets": [
+    "미국주식",
+    "거시·금리"
+   ],
+   "impact": "중립",
+   "importance": 2,
+   "tickers": [
+    "SPX"
+   ],
+   "added": "2026-12-20T22:22:32Z"
+  },
+  {
+   "id": "20261220-irgc-tankers-basra-halt",
+   "title": "이란 혁명수비대 '유조선 4척 폭발' 주장…이라크 바스라는 드론 공격에 원유 펌핑 일시 중단",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
+   "published": "2026-12-20T18:04:00Z",
+   "summary": "이라크 바스라 인근 해역에서 드론이 유조선 'SHT2'를 타격해 원유 펌핑이 일시 중단됐고, 인명 피해는 없었다고 이라크 당국이 밝혔습니다. 이란 혁명수비대는 호르무즈 해협에서 선박 간 환적 중이던 유조선들이 기뢰에 폭발했다고 주장했으며(미확인), 토요일 이후 피격 선박을 4척으로 집계했습니다. 로이터는 24시간 동안 최소 8척이 공격받아 개전 이후 하루 최다라고 전했습니다.",
+   "why": "주말 사이 공급 차질 우려가 커진 만큼 주초 유가와 물가·금리 기대에 상방 압력이 될 수 있습니다. 실제 수출 차질 규모와 기간은 아직 확인되지 않았습니다.",
+   "markets": [
+    "원자재·환율",
+    "거시·금리"
+   ],
+   "impact": "악재",
+   "importance": 2,
+   "tickers": [
+    "WTI",
+    "BRENT"
+   ],
+   "added": "2026-12-20T22:22:32Z"
+  },
+  {
+   "id": "20261220-saylor-orange-dot-xmas",
+   "title": "세일러 '성탄절 주황 점' 게시…스트래티지 8주 연속 비트코인 매수 시사",
+   "source": "Bitcoin.com News",
+   "url": "https://news.bitcoin.com/featured/michael-saylor-hints-at-another-strategy-bitcoin-buy-before-christmas/",
+   "published": "2026-12-20T14:30:00Z",
+   "summary": "마이클 세일러가 20일 X에 매수 암시 차트를 올려 성탄절 전 추가 매입 가능성을 내비쳤습니다. 스트래티지는 11월 2일~12월 14일 7주 연속 총 4,984 BTC를 샀고 보유량은 85만3,500 BTC, 평가액은 매입원가(643.5억 달러)보다 약 246.7억 달러 낮습니다. 보통주 매각 순수입 3.649억 달러 중 3.072억 달러는 STRC 우선주 환매에 쓰였습니다.",
+   "why": "매수 규모가 주당 500 BTC 수준으로 작아 수급 영향은 제한적일 수 있으며, 21일 공시 내용이 확인 포인트입니다.",
+   "markets": [
+    "코인",
+    "미국주식"
+   ],
+   "impact": "중립",
+   "importance": 1,
+   "tickers": [
+    "MSTR",
+    "BTC"
+   ],
+   "added": "2026-12-20T22:22:32Z"
+  },
   {
    "id": "20261220-justin-sun-wlfi-suit",
    "title": "저스틴 선, 월드리버티 상대 소송 캘리포니아 주법원서 이어가",
@@ -1000,6 +1078,27 @@
    "tickers": []
   },
   {
+   "id": "20261218-us-banks-ai-cyberattacks",
+   "title": "美 대형은행 'AI 활용 사이버공격 상당수 중국 등 국가 배후' 판단…은행지수 고점 대비 23%↓",
+   "source": "Implicator.ai",
+   "url": "https://www.implicator.ai/banks-suspect-china-ai-fueled-cyberattacks/",
+   "published": "2026-12-18T02:44:00Z",
+   "summary": "WSJ 첫 보도를 인용해, 미국 대형은행들이 AI로 가속된 공격의 상당 부분이 중국 등 국가 행위자 소행일 가능성이 높다고 본다고 전했습니다. 중국 측은 부인했습니다. KBW 은행지수는 15일 기준 8월 고점 대비 23.4% 낮았고, 에버코어 ISI는 보안 비용 증가로 은행 EPS가 3% 줄 수 있다고 추정했습니다.",
+   "why": "보안 비용 증가와 사고 리스크가 은행주 할인 요인이 될 수 있으며, 22일 국내 금융위 은행 해킹 점검회의와도 맞물립니다.",
+   "markets": [
+    "미국주식",
+    "국내주식"
+   ],
+   "impact": "악재",
+   "importance": 1,
+   "tickers": [
+    "KBE",
+    "JPM",
+    "BAC"
+   ],
+   "added": "2026-12-20T22:22:32Z"
+  },
+  {
    "id": "20261218-hyundai-mobis-buyback-cancel",
    "title": "현대모비스, 램프 분할 강행…시총 4.5% 자사주 매입 후 소각 예정",
    "source": "브릿지경제",
@@ -1724,6 +1823,26 @@
    ]
   },
   {
+   "id": "20261216-openai-credit-banks-resist",
+   "title": "오픈AI 신용한도 확대에 일부 은행 난색…'수익성까지 먼 AI 기업 노출' 우려",
+   "source": "The Star (로이터)",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/16/openai-faces-resistance-from-banks-in-bid-for-additional-credit-sources-say",
+   "published": "2026-12-16T15:20:00Z",
+   "summary": "로이터는 오픈AI가 상장 전 약 52억 달러 규모 회전신용한도 확대를 추진하지만 일부 은행이 AI 기업 익스포저를 우려해 저항하고 있다고 보도했습니다. 오픈AI의 올해 현금 소진은 450억 달러, 내년 400억 달러로 예상됩니다. 1년간 오라클 5년 CDS는 373bp, 소프트뱅크는 605bp로 크게 올랐습니다.",
+   "why": "AI 인프라 투자 자금 조달 여건이 빡빡해지면 관련 반도체·클라우드 기업 실적 기대에 부담이 될 수 있습니다.",
+   "markets": [
+    "미국주식",
+    "국내주식"
+   ],
+   "impact": "악재",
+   "importance": 2,
+   "tickers": [
+    "ORCL",
+    "9984.T"
+   ],
+   "added": "2026-12-20T22:22:32Z"
+  },
+  {
    "id": "20261216-us-flash-pmi-dec",
    "title": "미 12월 종합 PMI 51.3으로 9개월 최저…서비스·제조업 모두 예상 하회",
    "source": "StockAnalysis",
@@ -2160,6 +2279,24 @@
     "COIN",
     "CME"
    ]
+  },
+  {
+   "id": "20261216-galaxy-dormant-23100",
+   "title": "갤럭시 '15년 넘게 잠든 비트코인 2만3,100개 이동'…기존 기록의 약 10배",
+   "source": "디지털투데이",
+   "url": "https://www.digitaltoday.co.kr/en/view/139788/dormant-bitcoin-23100-move-possible-big-selloff-signal",
+   "published": "2026-12-15T23:56:00Z",
+   "summary": "갤럭시리서치에 따르면 12월 14일까지 30일간 15년 이상 휴면 비트코인 2만3,100개가 이동했고, 약 87.7%는 2009~2010년 채굴 보상분이었습니다. 5년 이상 휴면 물량도 12만8,773개가 새 주소로 옮겨져 기록을 세웠습니다. 갤럭시는 거래소 유입이 적어 매도보다 보안 이전으로 보이며, 양자 취약 물량 비중이 36%에서 33%로 줄었다고 추정했습니다.",
+   "why": "대규모 고래 이동은 매도 우려를 부를 수 있지만, 거래소 유입이 제한적이라면 당장의 공급 충격은 크지 않을 수 있습니다.",
+   "markets": [
+    "코인"
+   ],
+   "impact": "중립",
+   "importance": 1,
+   "tickers": [
+    "BTC"
+   ],
+   "added": "2026-12-20T22:22:32Z"
   },
   {
    "id": "20261216-dormant-btc-23100",
@@ -12887,297 +13024,6 @@
     "AMZN",
     "MSFT"
    ]
-  },
-  {
-   "id": "20261121-week-ahead-pce",
-   "title": "다음 주 25일 PCE·GDP·내구재 한꺼번에…26일 휴장·27일 조기 폐장",
-   "source": "The Closing Print",
-   "url": "https://www.theclosingprint.net/2026/11/post-market-and-weekly-summary-2026-11-20/",
-   "published": "2026-11-20T22:20:56Z",
-   "added": "2026-11-21T13:21:47Z",
-   "summary": "추수감사절 주간에는 10월 PCE 물가, 3분기 GDP 2차 추정치, 내구재 주문이 25일 오전 8시 30분(동부시간)에 함께 발표된다. 26일 미국 증시는 휴장하고 27일은 오후 1시 조기 폐장한다. 20일 VIX는 26% 뛰어 35.89로 마감했다.",
-   "why": "12월 FOMC 인상 여부를 가를 물가 지표가 거래일이 짧은 주에 몰려 있어 결과에 따라 변동성이 커질 수 있다.",
-   "markets": [
-    "거시·금리"
-   ],
-   "impact": "중립",
-   "importance": 2,
-   "tickers": []
-  },
-  {
-   "id": "20261121-nvda-14pct-low",
-   "title": "엔비디아 14% 급락해 52주 신저가…호실적에도 AI 거품론 확산",
-   "source": "머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uVUxMeGhDV2tQRTBCMVFmMERMTlFvODExN0Jpd1UwTF9LZFU0SDJpa011MDRSMDh6ZzhsQlQ3Z2Vja1pLQVlFcmg3ZGhpb3hEaDJQZWZ0TzV1TG1ZRlRYaVR6QVc5R2xsZDhKZGlOdkE4NDJhU0HSAXtBVV95cUxQQ051RnFWbDMtbkZCWkM4dU0ta25xWUZDZ2pLWGdSNXltaDNpVUJPdEkzXzBmdlFhVlpZOUFBdzUyeUwtVmlOdk1IVWlHSnVWV2x2OC1ULVdWTUNreVpCTDk0a0pVcEM0TjNXYk5WZGFubDYzM0cyQU9YQjg?oc=5",
-   "published": "2026-11-20T21:35:09Z",
-   "added": "2026-11-20T22:26:43Z",
-   "summary": "엔비디아 주가가 하루 새 약 14% 떨어지며 52주 최저치로 내려앉았다. 17일 시장 예상을 웃돈 실적을 냈지만 CEO 공백, SEC 공시 조사, 대중 규제 부담에 AI 투자 회의론까지 겹치며 매도세가 몰렸다.",
-   "why": "AI 인프라 대표 종목의 급락은 HBM·서버 공급망에 속한 SK하이닉스·삼성전자 등 국내 반도체주 심리에도 직접 부담이 될 수 있음.",
-   "markets": [
-    "미국주식",
-    "국내주식"
-   ],
-   "impact": "악재",
-   "importance": 3,
-   "tickers": [
-    "NVDA",
-    "000660.KS",
-    "005930.KS"
-   ]
-  },
-  {
-   "id": "20261121-sox-107-panic",
-   "title": "필라델피아 반도체지수 10.7% 폭락…반도체주 '패닉' 장세",
-   "source": "연합인포맥스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80eDZGbTc5SElQUjFZa2pXVThlaXJWZS1sMjNPSERIc2NieHcxaHZ3NUtSSHFBNV81N2J2OWh2dlBtT3V5Y1h0NURsUDM1Q2FTbFEtdkxDYlVpOEhrQUhJSzhmNnp2NE10bDh2VF9lWFjSAXRBVV95cUxOSENCNzRVSnpVSk1YNTZuWFhxaW9KTExHeS02SDhUeDN2R2hub2EwUlF1dW83N2YwTVUxb1gzSHNMbHhFOHJvalVQV2tCYVVlWVJtTlNEVk9JU1JncnBZWmw5c2QweUFpNFJrNHZiazk1QjdlbA?oc=5",
-   "published": "2026-11-20T21:10:21Z",
-   "added": "2026-11-20T22:26:43Z",
-   "summary": "20일 미국 반도체 업종 전반에 투매가 쏟아지며 필라델피아 반도체지수가 10.7% 급락했다. 연합인포맥스는 업황 전망이 불투명해진 이른바 시계 제로 상황이라고 표현했다.",
-   "why": "같은 날 코스피가 이미 5% 넘게 빠진 상황에서 미 반도체지수 두 자릿수 하락이 더해져 월요일 국내 반도체 대형주에 추가 하락 압력이 이어질지 주목됨.",
-   "markets": [
-    "미국주식",
-    "국내주식"
-   ],
-   "impact": "악재",
-   "importance": 3,
-   "tickers": [
-    "SOX",
-    "NVDA",
-    "AMD"
-   ]
-  },
-  {
-   "id": "20261121-foreign-kr-bond-buy",
-   "title": "외국인, 한국 주식 팔면서 채권은 7.4조원 순매수",
-   "source": "매일경제",
-   "url": "https://www.mk.co.kr/news/stock/12215101",
-   "published": "2026-11-20T21:09:59Z",
-   "added": "2026-11-20T22:26:43Z",
-   "summary": "외국인 투자자가 국내 증시에서 대규모 매도를 이어가는 가운데 국내 채권은 7조4천억원어치를 사들였다고 매일경제가 전했다. 주식 시장의 바닥이 어디인지에 대한 논쟁도 함께 커지고 있다.",
-   "why": "외국인 자금이 한국 시장을 완전히 떠나기보다 위험자산에서 채권으로 옮겨가는 흐름으로 볼 수 있어, 주식 수급 부담은 이어지되 환율 급등은 일부 완충될 수 있음.",
-   "markets": [
-    "국내주식",
-    "원자재·환율",
-    "거시·금리"
-   ],
-   "impact": "혼재",
-   "importance": 2,
-   "tickers": [
-    "KOSPI",
-    "USDKRW"
-   ]
-  },
-  {
-   "id": "20261121-ust-shortend-rally",
-   "title": "美 국채 단기물 주도 강세…기술주 패닉에 '12월 동결' 관측 고개",
-   "source": "KB Think",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvYlJQWjM2TUI1YzVkMXBINkVJMlJkSzF4WWRjNFBJQ05aUFRCZFY5ZGYzYjFnM2FjTndrb1NCOVpVRGp3dDVrQ3VMYWlrNDRvdFMwY2xWTUQ4NFo1aHkyeW0tbmkxZ1dVNXFoMzZOS19Idw?oc=5",
-   "published": "2026-11-20T21:07:15Z",
-   "added": "2026-11-20T22:26:43Z",
-   "summary": "주식 급락으로 안전자산 수요가 몰리며 미 국채 가격이 크게 올랐고 특히 단기물 금리가 큰 폭으로 내렸다. 10년물 금리는 최신 시세 기준 4.91% 수준으로 전날 5.05%에서 떨어졌으며, 시장 일각에서는 12월 금리 동결 가능성이 거론되기 시작했다.",
-   "why": "연준 인사들의 매파 발언과 달리 시장이 금융 불안을 근거로 동결 쪽 기대를 일부 반영하기 시작해, 다음 주 PCE와 연준 발언에 따른 금리 변동성이 커질 수 있음.",
-   "markets": [
-    "거시·금리",
-    "미국주식"
-   ],
-   "impact": "혼재",
-   "importance": 2,
-   "tickers": [
-    "US10Y",
-    "US2Y"
-   ]
-  },
-  {
-   "id": "20261121-nasdaq-528-correction",
-   "title": "나스닥 5.28% 폭락해 올해 상승분 반납…S&P500·다우 조정 진입",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-november-19-dow-sp-500-nasdaq-anthropic-nvidia-141644188.html",
-   "published": "2026-11-20T21:05:00Z",
-   "added": "2026-11-20T22:26:43Z",
-   "summary": "20일 뉴욕증시에서 AI 관련주 투매가 번지며 나스닥 종합지수가 5.28% 급락해 22,617선으로 밀렸고 2026년 연간 상승분을 모두 잃었다. S&P500은 약 3.7% 내린 6,910선에서 마감했고, 다우와 함께 고점 대비 10% 이상 하락한 조정 국면에 들어섰다.",
-   "why": "미국 대표 지수가 동반 조정에 들어서며 위험자산 전반의 투자심리가 크게 위축된 상태로, 다음 주 아시아 증시와 코인 시장에도 매도 압력이 이어질 수 있음.",
-   "markets": [
-    "미국주식",
-    "국내주식",
-    "코인"
-   ],
-   "impact": "악재",
-   "importance": 3,
-   "tickers": [
-    "^IXIC",
-    "^GSPC",
-    "^DJI"
-   ]
-  },
-  {
-   "id": "20261121-btc-below-60k-liq",
-   "title": "비트코인 4개월 만에 6만 달러 붕괴…5.8만 달러대, 청산 15억 달러",
-   "source": "블록미디어",
-   "url": "https://www.blockmedia.co.kr/archives/1168815?utm_source=general&utm_medium=rss",
-   "published": "2026-11-20T21:01:35Z",
-   "added": "2026-11-20T22:26:43Z",
-   "summary": "미국 기술주 급락에 위험회피가 번지며 비트코인이 7월 이후 처음으로 6만 달러 아래로 내려가 5.8만 달러대까지 밀렸다. 하루 새 암호화폐 레버리지 포지션 약 15억 달러가 청산됐고, 비트코인은 7주 연속 주간 하락 흐름을 이어가고 있다.",
-   "why": "주요 지지선이 깨지면서 7월 저점 재시험 가능성이 거론되며, 공포·탐욕 지수 12의 극단적 공포 국면이 이어지고 있음.",
-   "markets": [
-    "코인"
-   ],
-   "impact": "악재",
-   "importance": 3,
-   "tickers": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "20261121-gap-best-day",
-   "title": "폭락장 속 갭 11% 급등…16개월 만의 최고 하루",
-   "source": "Stocktwits",
-   "url": "https://stocktwits.com/news-articles/markets/equity/gap-stock-heads-for-best-day-in-16-months-but-old-navy-s-turnaround-divide-wall-street/cZYAQjbRJAp",
-   "published": "2026-11-20T21:00:00Z",
-   "added": "2026-11-21T22:27:10Z",
-   "summary": "의류업체 갭이 3분기 실적 발표 후 20일 11% 넘게 오르며 16개월 만의 최대 일간 상승률을 기록했다. 다만 주력 브랜드 올드네이비의 회복 지속 여부를 두고 월가 평가는 엇갈렸다.",
-   "why": "AI주 투매 속에서도 실적이 받쳐 주는 소비주로 매수세가 이동할 수 있음을 보여 주는 사례.",
-   "markets": [
-    "미국주식"
-   ],
-   "impact": "호재",
-   "importance": 1,
-   "tickers": [
-    "GAP"
-   ]
-  },
-  {
-   "id": "20261121-dprk-binance-launder",
-   "title": "북한 연계 해커, 바이낸스 탈취 비트코인 1.49억 달러 이상 세탁",
-   "source": "블루밍비트",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nUzVIbFc1bFJsWTJtZ25acnZDNGVCajc0MEdDbDJHSUtmM2gyLUt1b0JIU3ZZYkJTVEVnZHNuWjgyZHY3SzlvYTNyRzNHekdU?oc=5",
-   "published": "2026-11-20T20:16:16Z",
-   "added": "2026-11-20T22:26:43Z",
-   "summary": "바이낸스 해킹 자금을 북한 연계 해커가 비트코인 형태로 1억4,900만 달러 넘게 세탁한 것으로 파악됐다. 블록미디어는 해커가 이더리움을 비트코인으로 바꾼 뒤 코인조인 방식으로 추적을 피하고 있다고 보도했다.",
-   "why": "탈취 자산이 시장에 매도 물량으로 나올 수 있다는 우려와 거래소 보안 불안이 약세장 심리를 더 무겁게 할 수 있음.",
-   "markets": [
-    "코인"
-   ],
-   "impact": "악재",
-   "importance": 1,
-   "tickers": [
-    "BTC",
-    "ETH",
-    "BNB"
-   ]
-  },
-  {
-   "id": "20261121-gold-4pct-drop",
-   "title": "금값 4% 급락…증시 폭락에 포지션 처분, 3,500달러선 위태",
-   "source": "연합인포맥스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1valEzcWpaeFZBandsSkJDeE1JcGJBN2hBOVA2SkR2cndSYlN1QWRWVzVzWU9uRGowci1JNkpTR0Z0VkJfSUhRMFpGdHcyTlh1VVpDVVc4UEF0S3FTTWJ3ZDk5WElmM3NfNE5TVU1McFo?oc=5",
-   "published": "2026-11-20T19:41:20Z",
-   "added": "2026-11-20T22:26:43Z",
-   "summary": "증시 급락으로 손실을 메우려는 포지션 정리 매물이 나오며 금 가격이 하루에 약 4% 떨어졌다. 최신 시세는 온스당 3,527달러 수준으로 3,500달러 선에 다가섰다.",
-   "why": "위기 때 안전자산인 금까지 함께 팔리는 것은 현금 확보 수요가 강하다는 신호로 해석될 수 있으며, 금 연동 자산과 원자재 투자심리에 부담.",
-   "markets": [
-    "원자재·환율"
-   ],
-   "impact": "악재",
-   "importance": 2,
-   "tickers": [
-    "GOLD"
-   ]
-  },
-  {
-   "id": "20261121-trump-overseas-dc-tax",
-   "title": "트럼프 \"해외에 데이터센터 짓는 미 기업에 막대한 세금\"",
-   "source": "블록미디어",
-   "url": "https://www.blockmedia.co.kr/archives/1168769?utm_source=general&utm_medium=rss",
-   "published": "2026-11-20T19:22:09Z",
-   "added": "2026-11-20T22:26:43Z",
-   "summary": "트럼프 대통령이 해외에 데이터센터를 건설하는 미국 기업에 큰 세금을 매기겠다고 언급했다. 구체적인 세율이나 시행 시점은 제시되지 않았다.",
-   "why": "빅테크의 해외 AI 인프라 투자 비용이 늘어날 수 있다는 우려로 이미 약세인 클라우드·AI주의 불확실성을 키울 수 있음. 실제 입법 여부는 미정.",
-   "markets": [
-    "미국주식"
-   ],
-   "impact": "악재",
-   "importance": 2,
-   "tickers": [
-    "MSFT",
-    "AMZN",
-    "GOOGL",
-    "META"
-   ]
-  },
-  {
-   "id": "20261121-jpm-btc-mining-cost",
-   "title": "JP모건 \"비트코인 채굴 원가 8.6만 달러\"…시세는 6만 달러 하회",
-   "source": "블록미디어",
-   "url": "https://www.blockmedia.co.kr/archives/1168787?utm_source=general&utm_medium=rss",
-   "published": "2026-11-20T19:19:16Z",
-   "added": "2026-11-20T22:26:43Z",
-   "summary": "JP모건은 비트코인 채굴 원가를 약 8만6천 달러로 추정했다고 더블록을 인용해 블록미디어가 전했다. 현재 시세가 6만 달러를 밑돌아 원가보다 크게 낮은 상태다.",
-   "why": "시세가 채굴 원가를 밑돌면 수익성이 낮은 채굴업체의 비트코인 매도나 가동 중단이 늘 수 있어 채굴주와 공급 측면을 함께 볼 필요가 있음.",
-   "markets": [
-    "코인",
-    "미국주식"
-   ],
-   "impact": "악재",
-   "importance": 1,
-   "tickers": [
-    "BTC",
-    "MARA",
-    "RIOT"
-   ]
-  },
-  {
-   "id": "20261121-gop-regret-split",
-   "title": "美 공화당 지도부 \"스테이블코인법·시장구조법 분리 추진 후회\"",
-   "source": "블루밍비트",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ESmNKUWp3ZUFXbzc2QUxJMVhfMmlLcjVqUmMzZVo2c09PQ3VXV3ZkdmhwM08tQTNyUXJOYjBsWkctVEFRcTZ5dE50U1ZoaFEw?oc=5",
-   "published": "2026-11-20T19:11:21Z",
-   "added": "2026-11-20T22:26:43Z",
-   "summary": "미국 공화당 지도부가 스테이블코인 법안과 암호화폐 시장구조법을 따로 추진한 것을 후회한다고 언급했다. 시장구조법(CLARITY 법안) 처리가 지연되고 있는 상황과 맞물린 발언이다.",
-   "why": "코인 업계가 기다려 온 시장구조법의 연내 통과 가능성이 낮아 보인다는 신호로 해석될 수 있어 규제 기대감에는 부정적.",
-   "markets": [
-    "코인"
-   ],
-   "impact": "악재",
-   "importance": 1,
-   "tickers": []
-  },
-  {
-   "id": "20261121-eth-below-1700",
-   "title": "이더리움 1,700달러 지지선 붕괴…4개월 만에 최저",
-   "source": "코인리더스",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5aNE1YaklUM1d4NloyZUlYUmR6ZDZ2M1VOWWdtLTNhWk9qSllrbm5FWlA4UmF6QlBsSmQ4MzBNNGFlS0ZZWmxPVXNR?oc=5",
-   "published": "2026-11-20T18:53:37Z",
-   "added": "2026-11-20T22:26:43Z",
-   "summary": "이더리움이 1,700달러 선을 내주며 4개월 만의 최저 수준으로 떨어졌다. 최신 시세 기준으로는 1,615달러 부근에서 거래되고 있다.",
-   "why": "비트코인보다 하락 폭이 커 알트코인 전반의 약세가 이어지고 있으며, 펀딩비도 마이너스로 돌아서 매도 우위 포지션이 쌓인 상태로 보임.",
-   "markets": [
-    "코인"
-   ],
-   "impact": "악재",
-   "importance": 2,
-   "tickers": [
-    "ETH"
-   ]
-  },
-  {
-   "id": "20261121-cook-hike-needed",
-   "title": "쿡 연준 이사 \"물가 하락 증거 거의 없어…금리 인상 필요\"",
-   "source": "Reuters (Investing.com)",
-   "url": "https://www.investing.com/news/economy-news/feds-cook-says-rate-hikes-needed-to-lower-high-inflation-5042321",
-   "published": "2026-11-20T17:18:00Z",
-   "added": "2026-11-20T22:26:43Z",
-   "summary": "리사 쿡 연준 이사는 20일 현재 정책금리가 충분히 높지 않다며 높은 인플레이션을 낮추려면 금리 인상이 필요하다고 밝혔다. 그는 인상을 미룰수록 대응이 늦어질 위험이 있다고 지적했고, 성장과 고용은 견조하다고 평가했다.",
-   "why": "월러 이사에 이어 쿡 이사까지 인상 필요성을 강조해 12월 8~9일 FOMC 인상 가능성이 유지되며, 금리 부담이 성장주와 코인에 계속 작용할 수 있음.",
-   "markets": [
-    "거시·금리",
-    "미국주식",
-    "코인"
-   ],
-   "impact": "악재",
-   "importance": 3,
-   "tickers": [
-    "FOMC"
-   ]
   }
  ],
  "events": [
@@ -13704,7 +13550,7 @@
    "id": "20261221-mstr-8k",
    "date": "2026-12-21",
    "title": "스트래티지 주간 공시(8-K)",
-   "note": "FinanceFeeds가 코인 촉매로 제시, 16일 스트래티지 표시 지갑에서 약 2만6,967 BTC 이동(룩온체인) 관련 설명 여부 주목"
+   "note": "FinanceFeeds가 코인 촉매로 제시, 16일 스트래티지 표시 지갑에서 약 2만6,967 BTC 이동(룩온체인) 관련 설명 여부 주목 — 세일러가 20일 '성탄절 주황 점' 게시로 8주 연속 매수 시사(Bitcoin.com)"
   },
   {
    "id": "20261221-kr-export-1-20",
@@ -13727,6 +13573,12 @@
    "note": "5대 금융지주·은행 소집, 정부서울청사 비공개 회의(헤럴드경제)"
   },
   {
+   "id": "20261222-house-chip-bill",
+   "date": "2026-12-22",
+   "title": "美 하원 칩 수출통제 법안 심의",
+   "note": "상원 통과한 S.6088(AI 칩·장비 적성국 수출 차단, 칩 위치 추적) — 하원이 현지 21일(월) 다룰 수 있다는 보도(TechCrunch), 일정 미확정"
+  },
+  {
    "id": "20261223-kr-public-relocation",
    "date": "2026-12-23",
    "title": "공공기관 지방이전 명단 발표",
@@ -13743,7 +13595,7 @@
    "id": "20261223-us-pce",
    "date": "2026-12-23",
    "title": "미국 PCE 물가",
-   "note": "11월 PCE·3분기 GDP 확정치·11월 내구재 주문 현지 08:30 발표, 로이터 조사 근원 PCE 전년비 3.3% 예상(10월과 같음)(Antigua News)",
+   "note": "11월 PCE·3분기 GDP 확정치·11월 내구재 주문 현지 08:30 발표, 로이터 조사 근원 PCE 전년비 3.3% 예상(10월과 같음)(Antigua News) — 3분기 GDP 직전 추정치 4.3%(Benzinga)",
    "time": "22:30"
   },
   {
