@@ -1,17 +1,241 @@
 {
  "meta": {
-  "updated_at": "2026-12-21T13:22:46Z",
-  "headline": "코스피 2.7% 반등해 5,290·12월 수출 역대 최대…앤트로픽 나스닥100 첫날, 美 하원 칩법 표결·23일 PCE 대기",
+  "updated_at": "2026-12-21T22:28:04Z",
+  "headline": "S&P500 4일째 상승·앤트로픽 편입 첫날 4%↓…美 10년물 5% 재돌파, 비트코인 4.5만달러 하회·23일 PCE 대기",
   "bullets": [
-   "코스피는 기관 1.3조 원 순매수와 현대차 15% 급등에 2.72% 오른 5,290.34로 마감했으나, 외국인은 12거래일째 순매도했습니다(한국경제·한국경제TV).",
-   "12월 1~20일 수출이 788.6억 달러(+83.5%)로 역대 최대였고 반도체가 +237.3%·비중 49.8%였으며, 원·달러는 1,332.4원으로 3일째 하락했습니다(서울경제·한국경제TV).",
-   "미 지수선물은 나스닥100 선물이 5주 고점을 기록하며 올랐고, 편입 첫날 앤트로픽은 프리마켓 2%대 약세, 엔비디아는 칩법 하원 표결을 앞두고 3% 상승했습니다(로이터·StreetInsider·Invezz).",
-   "비트코인은 45,582달러·공포탐욕 14로 올해 약 48% 하락 중이며, 스트래티지는 지난주 1,500 BTC만 샀습니다(Investing.com·prices.json·alternative.me·SEC).",
-   "10년물 4.979%·브렌트 90달러 안팎에서 1월 0.25%p 인상 확률은 약 83%이며, 23일 PCE·3분기 GDP 확정치, 25일 성탄 휴장·비트코인 옵션 만기가 다음 변수입니다(prices.json·로이터·The Edge)."
+   "미국: 21일 S&P500 0.66% 오른 7,349·나스닥 0.52%↑로 4거래일 연속 상승, 알파벳 2.7%↑가 이끌었고 앤트로픽은 나스닥100 편입 첫날 4%대 하락(서울경제·CoinDesk).",
+   "금리: 미 10년물 금리가 5.01%로 2주 만에 5%를 다시 넘었고, 연준의 내년 추가 인상 전망이 부담으로 남아 있음(AP).",
+   "코인: 비트코인 4만4천달러대로 사상 첫 2년 연속 연간 하락 위기, 지난주 현물 ETF 9.02억달러 순유출·공포탐욕지수 14(CoinDesk·alternative.me).",
+   "한국: 21일 코스피 2.72% 오른 5,290.34로 반등했지만 외국인은 순매도 지속, 원/달러는 1,334원대(한국경제·prices.json).",
+   "반도체: 美 하원이 상원 통과 칩 수출통제 법안(S.6088)을 표결에 부친 가운데 KLA·어플라이드 등 장비주가 장중 5%대 급락, 표결 결과는 미확인.",
+   "원자재: 브렌트유 90.61달러(+0.66%)로 중동 긴장 속 고유가 유지, 금은 온스당 3,648달러로 약세(서울경제·prices.json).",
+   "다음 변수: 23일 22:30 미국 PCE·GDP 확정치, 24일 미국 조기 폐장, 25일 비트코인 옵션 약 122억달러 만기."
   ],
   "schedule": "매일 07:19 · 22:19 (KST)"
  },
  "articles": [
+  {
+   "id": "20261222-vistra-nuclear-gm-ndx",
+   "title": "비스트라 원전 검토에 6.4%↑, GM은 나스닥100 편입 첫날 5%↑",
+   "source": "The Korea Times (AP)",
+   "url": "https://www.koreatimes.co.kr/world/20261222/us-stocks-tick-higher-as-wall-street-heads-for-4th-straight-gain",
+   "published": "2026-12-21T19:25:00Z",
+   "summary": "비스트라는 펜실베이니아 쉬핑포트 발전소의 원자력 활용을 검토한다는 소식에 6.4% 올라 S&P500 내 상승률 1위를 기록했고, X-에너지도 8.8% 올랐습니다. 이날 나스닥100에 새로 들어간 제너럴모터스는 5% 상승했습니다.",
+   "why": "AI 전력 수요와 맞물린 원전 테마가 이어지고 있어 국내 원전 관련주 심리에도 참고가 될 수 있습니다.",
+   "markets": [
+    "미국주식"
+   ],
+   "impact": "호재",
+   "importance": 1,
+   "tickers": [
+    "VST",
+    "GM"
+   ],
+   "added": "2026-12-21T22:28:04Z"
+  },
+  {
+   "id": "20261222-capital-one-cars-com",
+   "title": "캐피털원, 카스닷컴 주당 17달러 현금 인수…약 9.9억달러",
+   "source": "SEC 8-K (Capital One)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm",
+   "published": "2026-12-21T12:00:00Z",
+   "summary": "캐피털원이 카스닷컴을 주당 17달러 현금, 지분가치 약 9억9,300만 달러에 인수하기로 했습니다. 공개매수 후 2단계 합병 방식이며 2027년 1분기 마무리 예정입니다. 발표 당일 카스닷컴 주가는 30%대 급등했습니다(AP).",
+   "why": "자동차 금융과 온라인 판매 플랫폼의 수직 통합 사례로, 관련 업종 M&A 기대를 자극할 수 있습니다.",
+   "markets": [
+    "미국주식"
+   ],
+   "impact": "중립",
+   "importance": 1,
+   "tickers": [
+    "COF",
+    "CARS"
+   ],
+   "added": "2026-12-21T22:28:04Z"
+  },
+  {
+   "id": "20261222-oil-brent-9061-iran",
+   "title": "브렌트유 90.61달러로 소폭 상승…중동 긴장 속 고유가 유지",
+   "source": "서울경제(Seoul Economic Daily) / The Korea Times",
+   "url": "https://www.koreatimes.co.kr/world/20261222/us-stocks-tick-higher-as-wall-street-heads-for-4th-straight-gain",
+   "published": "2026-12-21T21:50:00Z",
+   "summary": "21일 브렌트유 2월물은 0.66% 오른 배럴당 90.61달러, WTI 1월물은 0.85% 오른 81.94달러를 기록했습니다(서울경제). AP는 이란과의 분쟁이 이어지며 유가가 높은 수준을 유지하고 있다고 전했습니다.",
+   "why": "90달러대 유가는 물가 부담을 키워 연준 추가 인상 경계를 높이는 요인으로, 정유·에너지주에는 우호적이지만 항공·운송에는 부담입니다.",
+   "markets": [
+    "원자재·환율",
+    "거시·금리"
+   ],
+   "impact": "혼재",
+   "importance": 2,
+   "tickers": [
+    "BRENT",
+    "WTI"
+   ],
+   "added": "2026-12-21T22:28:04Z"
+  },
+  {
+   "id": "20261222-alphabet-gemini-helium",
+   "title": "알파벳, 제미나이 '헬륨' 평가 결과에 3%대 상승",
+   "source": "Longbridge",
+   "url": "https://longbridge.com/en/news/309405866",
+   "published": "2026-12-21T17:56:00Z",
+   "summary": "알파벳은 독립 평가기관이 구글 제미나이 헬륨 모델이 경쟁 모델과 비슷한 성능을 더 낮은 작업당 비용으로 냈다고 평가하면서 장중 약 3% 올랐습니다. 서울경제 집계 기준 종가 상승률은 2.72%였습니다. 같은 날 AST스페이스모바일(+16%대)·로블록스(+10%대)도 강세였습니다.",
+   "why": "AI 모델 경쟁에서 비용 효율이 부각되며 빅테크 간 차별화가 진행되는 모습이며, AI 관련주 내 순환매 가능성을 보여 줍니다.",
+   "markets": [
+    "미국주식"
+   ],
+   "impact": "호재",
+   "importance": 2,
+   "tickers": [
+    "GOOGL",
+    "ASTS",
+    "RBLX"
+   ],
+   "added": "2026-12-21T22:28:04Z"
+  },
+  {
+   "id": "20261222-btc-etf-902m-outflow-bitmine",
+   "title": "비트코인 현물 ETF 지난주 9.02억달러 순유출…비트마인 ETH 공급 5% 확보",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+   "published": "2026-12-21T18:00:00Z",
+   "summary": "SoSoValue 집계로 미국 비트코인 현물 ETF는 지난주 9억200만 달러가 순유출돼 전주 5억200만 달러 순유입에서 반전됐습니다. 비트마인은 지난주 약 1,000만 달러어치 이더리움을 사들여 보유량 611만6천 ETH로 공급량의 5%에 도달했고, 톰 리는 매수가 끝났을 수 있다고 언급했습니다. 스트래티지는 연초 대비 63% 하락한 상태입니다.",
+   "why": "기관 자금 유출 재개와 대형 매수 주체(비트마인)의 매수 종료 시사는 수급상 부담이 될 수 있습니다.",
+   "markets": [
+    "코인"
+   ],
+   "impact": "악재",
+   "importance": 2,
+   "tickers": [
+    "BTC",
+    "ETH",
+    "BMNR",
+    "MSTR",
+    "IBIT"
+   ],
+   "added": "2026-12-21T22:28:04Z"
+  },
+  {
+   "id": "20261222-btc-back-to-back-annual-loss",
+   "title": "비트코인 4만4천달러대…사상 첫 2년 연속 연간 하락 위기",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+   "published": "2026-12-21T21:27:00Z",
+   "summary": "비트코인은 24시간 기준 약 3.5% 내린 4만4,850달러, 이더리움은 1,483달러 수준에서 거래됐습니다. CoinDesk는 비트코인이 1년 전보다 약 50% 낮아 2025년(-6%)에 이어 사상 첫 2년 연속 연간 하락을 앞두고 있다고 전했습니다. 같은 날 미국 증시가 오른 것과 대조적인 흐름이었습니다.",
+   "why": "주식 반등에도 코인이 약세를 이어가며 위험자산 간 디커플링이 나타나고 있고, 10년물 5% 재돌파와 달러 강세가 하방 압력으로 작용하는 모습입니다.",
+   "markets": [
+    "코인"
+   ],
+   "impact": "악재",
+   "importance": 3,
+   "tickers": [
+    "BTC",
+    "ETH"
+   ],
+   "added": "2026-12-21T22:28:04Z"
+  },
+  {
+   "id": "20261222-ust10y-5pct-again",
+   "title": "美 10년물 금리 5.01%로 2주 만에 5% 재돌파",
+   "source": "The Korea Times (AP)",
+   "url": "https://www.koreatimes.co.kr/world/20261222/us-stocks-tick-higher-as-wall-street-heads-for-4th-straight-gain",
+   "published": "2026-12-21T19:25:00Z",
+   "summary": "미국 10년물 국채금리가 지난 금요일 4.98%에서 5.01%로 올라 2주 만에 다시 5%를 넘었습니다. AP는 연준 위원들이 물가 대응을 위해 내년에 최소 두 차례 추가 인상을 예상하고 있다고 전했습니다. CoinDesk는 2년물 금리가 4.85%로 추가 인상을 반영하고 있다고 덧붙였습니다.",
+   "why": "장기금리 5% 고착은 성장주 밸류에이션과 비트코인 등 위험자산에 부담 요인이며, 23일 PCE 결과가 금리 방향의 단기 변수입니다.",
+   "markets": [
+    "거시·금리",
+    "미국주식"
+   ],
+   "impact": "악재",
+   "importance": 3,
+   "tickers": [
+    "US10Y"
+   ],
+   "added": "2026-12-21T22:28:04Z"
+  },
+  {
+   "id": "20261222-chip-equip-selloff-house-bill",
+   "title": "美 하원 칩 수출통제 법안 신속 표결…KLA·어플라이드 등 장비주 5%대 급락",
+   "source": "Longbridge / Cryptonews",
+   "url": "https://cryptonews.net/news/legal/33930613/",
+   "published": "2026-12-21T17:20:00Z",
+   "summary": "상원이 20일 만장일치로 통과시킨 S.6088(수출통제 현대화법)을 하원이 21일 신속 절차로 표결에 부쳤습니다. 법안은 AI 칩 추적 강화, 밀반출 제재 상향, 우려국행 고성능 칩 허가제, 동맹국 장비 규제 정렬 등을 담았습니다. Longbridge에 따르면 장중 KLA(-5.9%)·어플라이드머티리얼즈(-5.3%)·램리서치(-5.2%) 등 장비주가 급락했고, 하원 표결 결과와 대통령 서명 여부는 이 작업 시점에 확인되지 않았습니다.",
+   "why": "대중 장비·칩 판매 제한이 강화되면 미국 반도체 장비주와 엔비디아의 중국 매출에 부담이 될 수 있고, 국내 반도체 밸류체인에도 간접 영향이 있을 수 있습니다.",
+   "markets": [
+    "미국주식",
+    "국내주식"
+   ],
+   "impact": "악재",
+   "importance": 3,
+   "tickers": [
+    "KLAC",
+    "AMAT",
+    "LRCX",
+    "NVDA",
+    "ASML"
+   ],
+   "added": "2026-12-21T22:28:04Z"
+  },
+  {
+   "id": "20261222-anthropic-declaude-unlock",
+   "title": "'#DeClaude' 반발·보호예수 해제 일정 부각…앤트로픽 변동성 확대",
+   "source": "ZeroHedge",
+   "url": "https://www.zerohedge.com/markets/190-billion-wiped-out-anthropic-craters-declaude-revolt-hits-wall-street",
+   "published": "2026-12-21T17:00:00Z",
+   "summary": "앤트로픽 공동창업자가 19일 차기 Opus 모델에서 'LLM 사전학습' 연구 용도를 막겠다고 밝힌 뒤 주말 사이 개발자·연구자들의 구독 해지 등 반발이 이어졌다고 ZeroHedge가 전했습니다. 기사는 1월 5일 최대 3억300만 주, 1월 19일·2월 2일 각 최대 3억5,300만 주 등 보호예수 해제 상한 일정을 함께 정리했습니다. 해제 물량은 상한일 뿐 실제 매도 규모는 아니라고 덧붙였습니다.",
+   "why": "평판 이슈와 대규모 보호예수 해제 일정이 겹쳐 AI 대형주 투자심리에 변수가 될 수 있지만, 실제 매도 규모는 확인되지 않았습니다.",
+   "markets": [
+    "미국주식"
+   ],
+   "impact": "악재",
+   "importance": 2,
+   "tickers": [
+    "ANT",
+    "NVDA"
+   ],
+   "added": "2026-12-21T22:28:04Z"
+  },
+  {
+   "id": "20261222-anthropic-ndx-debut-fall",
+   "title": "앤트로픽, 나스닥100 편입 첫날 장중 11%↓…종가 기준 4%대 하락",
+   "source": "Longbridge / CoinDesk",
+   "url": "https://longbridge.com/en/news/309405866",
+   "published": "2026-12-21T17:56:00Z",
+   "summary": "앤트로픽은 나스닥100 편입 첫날 장 초반 10%대까지 밀렸다가 낙폭을 줄였고, CoinDesk 집계 기준 4.35% 내린 148.50달러에 마감했습니다. Longbridge는 지난 금요일 지수 편입 기대 급등(12.8%)의 되돌림, 일부 차기 모델의 외부 연구 접근 제한 방침에 대한 비판, 웨스트버지니아 데이터센터 공사 관련 보도를 하락 배경으로 들었습니다.",
+   "why": "지수 편입 수요가 금요일 종가에 대부분 반영된 뒤 차익 매물이 나온 것으로 보이며, 1월 5일부터 예정된 보호예수 해제가 단기 수급 부담 요인으로 거론됩니다.",
+   "markets": [
+    "미국주식"
+   ],
+   "impact": "악재",
+   "importance": 2,
+   "tickers": [
+    "ANT",
+    "NDX"
+   ],
+   "added": "2026-12-21T22:28:04Z"
+  },
+  {
+   "id": "20261222-us-close-4day-alphabet",
+   "title": "뉴욕증시 4거래일 연속 상승…S&P500 0.66%↑ 7,349, 알파벳 2.7%↑",
+   "source": "서울경제(Seoul Economic Daily)",
+   "url": "https://en.sedaily.com/world/2026/12/22/us-stocks-rise-on-tech-rebound-anthropic-falls-4-percent-on",
+   "published": "2026-12-21T21:50:00Z",
+   "summary": "21일 뉴욕증시에서 다우는 0.45% 오른 49,779.83, S&P500은 0.66% 오른 7,349.16, 나스닥은 0.52% 오른 25,017.28에 마감했습니다. 알파벳(+2.72%)·브로드컴(+2.42%)·아마존(+1.98%) 등 대형 기술주가 올랐고, 필라델피아 반도체지수는 0.68% 내렸습니다. 앤트로픽은 4.24% 하락했습니다.",
+   "why": "대형 기술주 반등으로 지수는 4일 연속 올랐지만 반도체지수는 약세였고 10년물 금리가 5%를 다시 넘어, 상승 폭이 금리 부담에 제한될 가능성이 있습니다.",
+   "markets": [
+    "미국주식"
+   ],
+   "impact": "호재",
+   "importance": 3,
+   "tickers": [
+    "SPX",
+    "IXIC",
+    "GOOGL",
+    "AVGO",
+    "AMZN",
+    "ANT"
+   ],
+   "added": "2026-12-21T22:28:04Z"
+  },
   {
    "id": "20261221-kospi-5290-inst",
    "title": "코스피 2.72% 오른 5,290…기관 1.3조 순매수·현대차 15% 급등",
@@ -12854,365 +13078,9 @@
     "SNDK"
    ],
    "added": "2026-11-22T22:28:05Z"
-  },
-  {
-   "id": "20261122-us-week-ahead-pce",
-   "title": "美 주간전망: AI 투매 이후 PCE 물가가 분수령…블랙프라이데이도 시험대",
-   "source": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JTEtMSE5kejVIblpUMTVGTzQxaFVLbkc5RHFJUU03UWlRdC1QSzFvTGpITzUwY0tpajg5dGtyWWZPX3MyLTJhWndISnFodHBCeG8ybGhtWUc2OUXSAWBBVV95cUxQOTdxTjlCZHdjbUVjQW04QmEtc2VLcHhQOC1nNzZSa1B2ajhkMk51dmY0TUkxeXlfWm1PTE5wRTFDa21pcHN0MFlRSWh5Vk94Y0huT3FQWERwT2NVaVpBSXc?oc=5",
-   "published": "2026-11-21T22:00:00Z",
-   "added": "2026-11-21T22:27:10Z",
-   "summary": "이번 주 뉴욕증시는 AI주 투매 여파 속에 25일 발표되는 10월 PCE 물가가 방향을 가를 변수로 꼽힌다. 추수감사절 휴장으로 거래일이 짧고, 블랙프라이데이 소비 동향도 투자심리를 가늠할 지표로 주목된다.",
-   "why": "PCE가 높게 나오면 12월 FOMC 인상 관측이 강해져 기술주 부담이 커질 수 있고, 반대면 낙폭 회복의 계기가 될 수 있음.",
-   "markets": [
-    "미국주식",
-    "거시·금리"
-   ],
-   "impact": "혼재",
-   "importance": 3,
-   "tickers": [
-    "SPX",
-    "PCE"
-   ]
-  },
-  {
-   "id": "20261122-kr-robot-stocks",
-   "title": "급락장에도 로봇주 약진…반도체 장비주 시총 넘어서기도",
-   "source": "연합뉴스",
-   "url": "https://www.yna.co.kr/view/AKR20261121027600008",
-   "published": "2026-11-21T21:20:00Z",
-   "added": "2026-11-21T22:27:10Z",
-   "summary": "코스피가 5,000선을 내준 급락장에서도 국내 로봇 관련주는 강세를 보였다. 일부 로봇주는 반도체 장비주의 시가총액을 넘어서기도 했다.",
-   "why": "반도체 쏠림이 풀리는 과정에서 테마 간 순환매가 나타나는 신호일 수 있으나 변동성은 클 수 있음.",
-   "markets": [
-    "국내주식"
-   ],
-   "impact": "혼재",
-   "importance": 1,
-   "tickers": [
-    "로봇"
-   ]
-  },
-  {
-   "id": "20261122-kospi-4500-floor",
-   "title": "코스피 5천 붕괴 뒤 증권가 \"4,500선 바닥\" 전망 확산",
-   "source": "뉴시스",
-   "url": "https://m.news.nate.com/view/20261122n01254",
-   "published": "2026-11-21T21:00:00Z",
-   "added": "2026-11-21T22:27:10Z",
-   "summary": "코스피가 4,869.96으로 5,000선을 내준 가운데 증권가에서 4,500선을 하단으로 보는 시각이 늘고 있다. 일부 증권사는 낙폭 과대에 따른 반등 시도를 예상하면서도 미국 PCE와 한은 금통위를 주요 변수로 꼽았다.",
-   "why": "23일 월요일 미 반도체 급락분 반영이 1차 시험대이며, 외국인 수급과 금통위 결과에 따라 변동성이 클 수 있음.",
-   "markets": [
-    "국내주식"
-   ],
-   "impact": "악재",
-   "importance": 2,
-   "tickers": [
-    "KOSPI",
-    "005930",
-    "000660"
-   ]
-  },
-  {
-   "id": "20261122-digital-asset-basic-law",
-   "title": "디지털자산기본법 정부안 이번 주 공개…발행·상장 전면 규율",
-   "source": "연합뉴스",
-   "url": "https://www.yna.co.kr/view/AKR20261121042700002",
-   "published": "2026-11-21T20:55:00Z",
-   "added": "2026-11-21T22:27:10Z",
-   "summary": "금융당국이 디지털자산 시장 전반을 규율하는 기본법 정부안을 이번 주 공개할 예정이다. 코인 발행·상장 규제와 스테이블코인 발행 주체 등이 핵심 쟁점으로 꼽힌다.",
-   "why": "제도화는 중장기적으로 시장 신뢰에 긍정적이지만, 세부 규제 강도에 따라 국내 거래소·알트코인에는 부담이 될 수 있음.",
-   "markets": [
-    "코인"
-   ],
-   "impact": "중립",
-   "importance": 2,
-   "tickers": [
-    "업비트",
-    "빗썸"
-   ]
-  },
-  {
-   "id": "20261122-bok-hike-resume",
-   "title": "한은, 26일 석 달 만에 금리 인상 재개 전망…\"내년까지 긴축\"",
-   "source": "연합뉴스",
-   "url": "https://www.yna.co.kr/view/AKR20261121021600002",
-   "published": "2026-11-21T20:45:01Z",
-   "added": "2026-11-21T22:27:10Z",
-   "summary": "한국은행이 26일 금융통화위원회에서 석 달 만에 기준금리 인상을 재개할 것이라는 전망이 우세하다. 시장에서는 긴축 기조가 내년까지 이어질 것으로 보고 있다. 같은 날 한은은 올해 성장률 전망을 3%대 후반으로 높일 것으로 예상된다.",
-   "why": "국내 증시 급락 국면에서 금리 인상은 밸류에이션 부담을 키울 수 있으나, 원화 약세를 누그러뜨리는 요인이 될 수 있음.",
-   "markets": [
-    "국내주식",
-    "거시·금리",
-    "원자재·환율"
-   ],
-   "impact": "악재",
-   "importance": 3,
-   "tickers": [
-    "KOSPI"
-   ]
-  },
-  {
-   "id": "20261121-dollar-alone-up",
-   "title": "금리 인상 우려에 달러만 강세…비트코인·금·주식 동반 후퇴",
-   "source": "블록미디어",
-   "url": "https://www.blockmedia.co.kr/archives/1169050",
-   "published": "2026-11-21T20:19:12Z",
-   "added": "2026-11-21T22:27:10Z",
-   "summary": "연준의 추가 금리 인상 우려 속에 달러가 강세를 보이는 반면 비트코인·금·주식은 함께 밀렸다. 20일 금은 온스당 3,515달러로 하루 새 약 4.6% 떨어졌고, 달러인덱스는 103.8 수준을 유지했다.",
-   "why": "안전자산인 금까지 매도된 것은 현금(달러) 선호가 강하다는 뜻으로, 위험자산 반등에는 금리 기대 변화가 필요해 보임.",
-   "markets": [
-    "원자재·환율",
-    "거시·금리",
-    "코인"
-   ],
-   "impact": "악재",
-   "importance": 2,
-   "tickers": [
-    "DXY",
-    "GOLD"
-   ]
-  },
-  {
-   "id": "20261121-btc-rebound-60k",
-   "title": "비트코인 2년 최저서 9% 반등해 6만 달러 회복…강제 청산 진정",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/11/21/bitcoin-bounces-9-from-two-year-low-to-retake-usd60-000-as-traders-eye-monday-s-stock-open",
-   "published": "2026-11-21T17:50:00Z",
-   "added": "2026-11-21T22:27:10Z",
-   "summary": "비트코인이 토요일 2년여 만의 저점에서 약 9% 되올라 6만 달러 선을 다시 넘었다. 대규모 청산으로 강제 매도가 쏟아진 뒤 매도 압력이 누그러진 흐름이다. 시장 참가자들은 월요일 미국 증시 개장을 다음 방향의 단서로 주시하고 있다.",
-   "why": "주말 반등은 레버리지 정리 이후의 기술적 반등 성격이 강해, 월요일 미 증시가 추가 투매로 이어지면 다시 흔들릴 수 있음.",
-   "markets": [
-    "코인"
-   ],
-   "impact": "혼재",
-   "importance": 3,
-   "tickers": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "20261121-nasdaq-worst-week",
-   "title": "나스닥 주간 10% 폭락…2020년 3월 이후 최악의 한 주",
-   "source": "Coinpaper",
-   "url": "https://coinpaper.com/39182/nasdaq-crashes-10-in-one-week-as-s-and-p-500-and-dow-enter-correction-territory",
-   "published": "2026-11-21T12:54:51Z",
-   "added": "2026-11-21T13:21:47Z",
-   "summary": "11월 20일로 끝난 주간에 나스닥 종합지수가 약 10% 떨어져 2020년 3월 이후 가장 나쁜 주를 기록했다. S&P500은 주간 8.6% 내려 7거래일 연속 하락했고 10월 6일 최고 종가보다 약 11.6% 낮다. 다우도 금요일 949포인트 떨어진 48,147로 마감했다.",
-   "why": "AI 대형주 중심의 매도가 지수 전반 조정으로 번진 만큼 다음 주 반등 여부가 위험자산 심리의 분기점이 될 수 있다.",
-   "markets": [
-    "미국주식"
-   ],
-   "impact": "악재",
-   "importance": 3,
-   "tickers": [
-    "^IXIC",
-    "^GSPC",
-    "^DJI"
-   ]
-  },
-  {
-   "id": "20261121-btcs-aave-loan",
-   "title": "이더 급락에 BTCS, 5,400만 달러 Aave 대출 청산 위험 SEC에 경고",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/11/21/ether-treasury-firm-btcs-warns-sec-its-usd54-million-aave-loan-could-be-liquidated",
-   "published": "2026-11-21T12:30:00Z",
-   "added": "2026-11-21T22:27:10Z",
-   "summary": "이더리움을 재무자산으로 보유한 나스닥 상장사 BTCS가 디파이 대출 플랫폼 Aave에서 빌린 5,400만 달러가 청산될 수 있다고 SEC에 밝혔다. 이더 가격 하락으로 담보 가치가 줄어든 탓이다.",
-   "why": "코인 트레저리 기업의 담보 청산은 추가 매도 물량으로 이어질 수 있어 이더리움 약세의 연쇄 위험 신호로 볼 수 있음.",
-   "markets": [
-    "코인",
-    "미국주식"
-   ],
-   "impact": "악재",
-   "importance": 2,
-   "tickers": [
-    "ETH",
-    "BTCS",
-    "AAVE"
-   ]
-  },
-  {
-   "id": "20261121-goldman-systematic-selling",
-   "title": "골드만 \"시스템 펀드 매도 전환…다음 주 미 주식 806억 달러 매물 가능\"",
-   "source": "BigGo Finance",
-   "url": "https://finance.biggo.com/news/709f3e3a-f85b-409e-b072-e96baf5df8ec",
-   "published": "2026-11-21T12:00:00Z",
-   "added": "2026-11-21T22:27:10Z",
-   "summary": "골드만삭스 패닉지수가 10점 만점에 9를 기록한 가운데, 추세추종 등 시스템 펀드가 약세 포지션으로 돌아섰다는 분석이 나왔다. 골드만은 다음 주 이들 펀드의 미국 주식 매도 규모가 최대 806억 달러에 이를 수 있다고 봤다.",
-   "why": "기계적 매도가 이어지면 펀더멘털과 무관하게 지수 하방 압력이 커질 수 있어, 월요일 개장 흐름이 중요함.",
-   "markets": [
-    "미국주식",
-    "국내주식"
-   ],
-   "impact": "악재",
-   "importance": 3,
-   "tickers": [
-    "SPX",
-    "NDX"
-   ]
-  },
-  {
-   "id": "20261121-nvidia-california-criminal",
-   "title": "캘리포니아주 엔비디아 조사, 형사 위반 가능성까지 확대",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-21/california-nvidia-probe-covers-potential-criminal-law-violations",
-   "published": "2026-11-21T12:00:00Z",
-   "added": "2026-11-21T22:27:10Z",
-   "summary": "블룸버그에 따르면 엔비디아의 대중국 칩 우회 판매 의혹에 대한 캘리포니아주 조사가 형사법 위반 가능성까지 다루는 것으로 확인됐다. 앞서 19일 캘리포니아 법무장관은 엔비디아에 소환장을 발부했고, 투자자 오도 여부도 들여다보고 있다.",
-   "why": "주간 14% 급락한 엔비디아에 규제·법적 불확실성이 더해져 AI 반도체 투자심리 회복을 늦출 수 있음.",
-   "markets": [
-    "미국주식",
-    "국내주식"
-   ],
-   "impact": "악재",
-   "importance": 2,
-   "tickers": [
-    "NVDA"
-   ]
-  },
-  {
-   "id": "20261121-oil-third-weekly-loss",
-   "title": "국제유가 3주 연속 주간 하락…호르무즈 유조선 공격에도 약세",
-   "source": "The Energy Brief",
-   "url": "https://theenergybrief94.substack.com/p/sat-recap-third-weekly-loss-despite",
-   "published": "2026-11-21T12:00:00Z",
-   "added": "2026-11-21T22:27:10Z",
-   "summary": "국제유가가 호르무즈 해협 유조선 공격 소식에도 3주 연속 주간 하락으로 마감했다. 브렌트유는 주간 약 4% 내렸고, WTI는 20일 배럴당 83.98달러로 마쳤다.",
-   "why": "지정학 위험보다 공급 과잉·수요 둔화 우려가 우세하다는 신호로, 물가 부담 완화 측면에서는 금리에 우호적일 수 있음.",
-   "markets": [
-    "원자재·환율"
-   ],
-   "impact": "혼재",
-   "importance": 1,
-   "tickers": [
-    "WTI",
-    "BRENT"
-   ]
-  },
-  {
-   "id": "20261121-anthropic-day2-drop",
-   "title": "앤트로픽 상장 이틀째 8.5% 급락…하루 시총 1,090억 달러 증발",
-   "source": "한국경제",
-   "url": "https://www.hankyung.com/article/202611211583i",
-   "published": "2026-11-21T10:58:33Z",
-   "added": "2026-11-21T13:21:47Z",
-   "summary": "앤트로픽은 상장 둘째 날 장중 15%까지 밀렸다가 8.5% 내린 88.91달러로 마감해 공모가 83달러에 근접했다. 하루 만에 시가총액 약 1,090억 달러가 사라졌고, 월가에서는 급락 책임을 두고 공방이 벌어졌다고 WSJ가 전했다.",
-   "why": "역대 최대 IPO의 부진이 AI 밸류에이션 부담을 부각시켜 AI 관련주와 후속 대형 IPO 심리에 부담이 될 수 있다.",
-   "markets": [
-    "미국주식"
-   ],
-   "impact": "악재",
-   "importance": 2,
-   "tickers": [
-    "ANT"
-   ]
-  },
-  {
-   "id": "20261121-goldman-panic-index",
-   "title": "골드만삭스 패닉지수 9 육박…\"다음 주 추가 투매 가능\"",
-   "source": "한국경제",
-   "url": "https://www.hankyung.com/article/202611211574i",
-   "published": "2026-11-21T10:41:47Z",
-   "added": "2026-11-21T13:21:47Z",
-   "summary": "블룸버그가 인용한 골드만삭스 트레이딩 데스크 보고서에 따르면 금요일 급락 뒤 회사 자체 패닉지수가 10점 만점에 9까지 올랐다. 골드만은 매도가 시스템(추세추종) 투자자 전반으로 확산됐다고 진단했다. 이에 따라 다음 주에도 상당한 규모의 추가 매도가 나올 수 있다고 봤다.",
-   "why": "기계적 매도 물량이 남아 있다면 단기 변동성이 이어질 수 있으나, 극단적 공포 수치는 과거 반등 신호로 해석되기도 해 해석이 엇갈린다.",
-   "markets": [
-    "미국주식",
-    "거시·금리"
-   ],
-   "impact": "악재",
-   "importance": 3,
-   "tickers": []
-  },
-  {
-   "id": "20261123-taiwan-short-ban",
-   "title": "대만, 23일부터 '전일 종가 미만 공매도' 금지…증거금 150%로",
-   "source": "아시아경제",
-   "url": "https://view.asiae.co.kr/article/2026112118562029613",
-   "published": "2026-11-21T09:56:00Z",
-   "summary": "대만 금융감독관리위원회가 23일 개장부터 직전 거래일 종가보다 낮은 가격의 공매도를 금지(헤지 예외)하고 최소 증거금 비율을 130%에서 150%로 올린다. 20일 가권지수는 6.23% 급락해 7개월 만의 최저로 마감했다. 이달 6일과 19일에도 제한 조치가 나왔지만 하락이 이어졌다.",
-   "why": "반도체 비중이 큰 대만의 방어책 효과는 국내 반도체주 흐름을 가늠하는 참고 지표가 될 수 있다.",
-   "markets": [
-    "거시·금리"
-   ],
-   "impact": "혼재",
-   "importance": 1,
-   "tickers": [
-    "TSM"
-   ],
-   "added": "2026-11-22T22:28:05Z"
-  },
-  {
-   "id": "20261121-btc-two-year-low-rebound",
-   "title": "비트코인 5.5만 달러 찍고 5.8만 달러대 회복…공포·탐욕 12",
-   "source": "COINOTAG",
-   "url": "https://en.coinotag.com/bitcoin-btc-two-year-low-55000-saturday-selloff",
-   "published": "2026-11-21T07:52:51Z",
-   "added": "2026-11-21T13:21:47Z",
-   "summary": "비트코인은 금요일 저녁 6만 달러를 내준 뒤 토요일 오전 약 5.5만 달러까지 떨어졌다가 5.8만 달러 안팎으로 일부 되돌렸다. 공포·탐욕 지수는 12로 극단적 공포 구간에 머물렀다.",
-   "why": "주말 저유동성 구간의 급등락이어서 월요일 미국 증시 개장 후 위험자산 흐름에 따라 방향이 다시 정해질 수 있다.",
-   "markets": [
-    "코인"
-   ],
-   "impact": "혼재",
-   "importance": 2,
-   "tickers": [
-    "BTC"
-   ]
-  },
-  {
-   "id": "20261121-moodys-apac-2027",
-   "title": "무디스 \"2027년 아태 기업 EBITDA 12% 증가\"…반도체 호황 지속 전망",
-   "source": "한국경제",
-   "url": "https://www.hankyung.com/article/2026112113727",
-   "published": "2026-11-21T05:30:47Z",
-   "added": "2026-11-21T13:21:47Z",
-   "summary": "무디스는 2027년 아시아·태평양(중국 제외) 비금융 기업 신용 전망을 '안정적'으로 제시했다. 아태 기업 EBITDA는 2026년 53% 증가에 이어 2027년 약 12% 늘 것으로 봤으나, 기술·미디어·통신(TMT)을 빼면 증가율이 8%에서 약 2%로 둔화한다고 예상했다.",
-   "why": "AI 메모리 수요가 이익 증가를 이끈다는 진단이어서 삼성전자·SK하이닉스 펀더멘털 논거가 되지만, 단기 주가는 미국 AI주 투매 영향을 더 크게 받을 수 있다.",
-   "markets": [
-    "국내주식"
-   ],
-   "impact": "호재",
-   "importance": 2,
-   "tickers": [
-    "005930",
-    "000660"
-   ]
-  },
-  {
-   "id": "20261121-btc-55k-liquidation",
-   "title": "비트코인 2년 만에 5.5만 달러대…24시간 청산 25억 달러",
-   "source": "KuCoin(Coinpaper)",
-   "url": "https://www.kucoin.com/news/flash/bitcoin-falls-below-55k-amid-2-5b-in-liquidations",
-   "published": "2026-11-21T04:03:21Z",
-   "added": "2026-11-21T13:21:47Z",
-   "summary": "비트코인이 21일 새벽 5.5만 달러 부근까지 밀려 2년여 만의 최저 수준을 찍었다. 코인글래스 기준 24시간 동안 약 25.3억 달러 규모 레버리지 포지션이 청산됐고 그중 22.7억 달러가 롱이었으며 약 36만 명이 영향을 받았다. 11월 현물 ETF 누적 순유출은 19일까지 약 34.7억 달러다.",
-   "why": "롱 포지션 대량 청산으로 레버리지가 상당 부분 정리됐지만 ETF 자금 이탈이 이어지는 한 추가 지지선 시험 가능성도 거론된다.",
-   "markets": [
-    "코인"
-   ],
-   "impact": "악재",
-   "importance": 3,
-   "tickers": [
-    "BTC"
-   ]
   }
  ],
  "events": [
-  {
-   "id": "20261121-waller-cook",
-   "date": "2026-11-21",
-   "title": "월러·쿡 연준 이사 연설",
-   "note": "발표 완료 — 쿡 '물가 하락 증거 거의 없어 금리 인상 필요'(Reuters), 월러는 12월 0.5%p 인상 가능성 재차 언급(Fortune)"
-  },
-  {
-   "id": "20261121-umich",
-   "date": "2026-11-21",
-   "time": "00:00",
-   "title": "미시간대 소비심리(확정)",
-   "note": "현지 20일 발표 — 확정치는 미확인, 예비치 51.0·1년 기대인플레 4.3%(StockAnalysis)"
-  },
   {
    "id": "20261122-russia-crypto",
    "date": "2026-11-22",
@@ -13717,7 +13585,7 @@
    "id": "20261221-anthropic-ndx",
    "date": "2026-12-21",
    "title": "앤트로픽 나스닥100 편입",
-   "note": "편입 — 앤트로픽 첫날 프리마켓 2%대 하락, JP모건 지수 비중 2.78%·패시브 수요 약 128억 달러 추정(StreetInsider). 코어위브·마이크로칩 등 편출"
+   "note": "편입 완료 — 장중 최대 11% 하락 후 4.35% 내린 148.50달러 마감(CoinDesk), 같은 날 GM도 편입돼 5%↑(AP)"
   },
   {
    "id": "20261221-mstr-8k",
@@ -13749,7 +13617,7 @@
    "id": "20261222-house-chip-bill",
    "date": "2026-12-22",
    "title": "美 하원 칩 수출통제 법안 심의",
-   "note": "상원 만장일치 통과 S.6088(AI 칩·장비 적성국 수출 차단, 칩 위치 추적) — 하원이 현지 21일 신속 절차로 표결, 3분의 2 찬성 필요(TNW)"
+   "note": "상원 만장일치 통과 S.6088 — 하원이 현지 21일 신속 절차로 표결, 결과·서명 여부는 미확인. 21일 KLA·어플라이드·램리서치 장중 5%대 급락(Longbridge)"
   },
   {
    "id": "20261223-kr-public-relocation",
